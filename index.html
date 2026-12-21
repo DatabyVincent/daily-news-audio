@@ -1,1 +1,62 @@
-<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Le Brief du Matin</title><body><h1>Le Brief du Matin</h1><p>Podcast quotidien d'actualité en français.</p><p><a href="feed.xml">S'abonner au flux RSS</a></p></body></html>
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Écouter le journal du jour et suivre le texte synchronisé."><title>Le Brief du Matin</title>
+<style>
+:root{color-scheme:light;--text:#142f48;--muted:#476078;--line:#cbd9e5;--blue:#245785;--paper:#f0f5fa}*{box-sizing:border-box}body{margin:0;color:var(--text);background:var(--paper);font:1rem/1.6 system-ui,sans-serif}main{max-width:49rem;margin:auto;padding:clamp(1rem,5vw,3rem)}header{margin-bottom:1.6rem}header p{margin:0;color:var(--muted)}h1{font-family:Georgia,serif;font-size:clamp(2.5rem,8vw,4.35rem);line-height:1.05;letter-spacing:-.05em;margin:.3rem 0 .6rem}h2{font-size:1.25rem;margin:0}a{color:var(--blue)}.player,.transcript{background:#fff;border:1px solid var(--line);border-radius:1rem;padding:clamp(.8rem,3vw,1.3rem)}.player{margin-bottom:.9rem}.links{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin-top:.7rem}.links a,.links button{font-size:.92rem}label{font-weight:680;display:block;margin-bottom:.3rem}select,button{font:inherit;color:inherit}select{max-width:100%;width:100%;padding:.55rem;border:1px solid var(--line);background:#fff;border-radius:.5rem}audio{display:block;width:100%;margin-top:.65rem}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:.65rem;flex-wrap:wrap}.toolbar label{font-size:.88rem;margin:0}.toolbar input{accent-color:var(--blue)}#note{margin:.3rem 0 .65rem;color:var(--muted);font-size:.92rem}#cues{max-height:min(53svh,30rem);overflow:auto;overscroll-behavior:contain;scrollbar-gutter:stable}.cue{display:block;text-align:left;background:none;border:0;border-left:3px solid transparent;width:100%;border-radius:.5rem;padding:.55rem .65rem;cursor:pointer;margin:.1rem 0}.cue:hover{background:#f4f7fb}.cue[aria-current="true"]{background:#e2eefb;border-left-color:#286595}.cue>span{display:block}.meta{color:var(--blue);font-size:.78rem;font-weight:720}:focus-visible{outline:2px solid #286595;outline-offset:2px}
+</style></head>
+<body><main><header><p>Le journal audio quotidien</p><h1>Le Brief du Matin</h1><p>Écoute l’épisode et suis le texte au fil de la lecture.</p></header>
+<section class="player" aria-label="Lecteur du podcast"><label for="episode">Épisode</label><select id="episode"></select><audio id="audio" preload="metadata" controls></audio><div class="links"><a id="download" href="latest.mp3">Télécharger le MP3</a><a href="feed.xml">S’abonner au flux RSS</a></div></section>
+<section class="transcript" aria-labelledby="trTitle"><div class="toolbar"><h2 id="trTitle">Texte synchronisé</h2><label><input id="follow" type="checkbox" checked> Suivre la lecture</label></div><p id="note">Choisis un épisode.</p><div id="cues" role="region" aria-label="Passages du texte" tabindex="0"></div></section>
+<noscript><p>Le texte interactif requiert JavaScript. <a href="latest.mp3">Écouter le dernier épisode</a>.</p></noscript>
+<p style="font-size:.84rem;color:var(--muted)">Voix de synthèse du duo : modèle <a href="https://huggingface.co/rhasspy/piper-voices/blob/03b8afc/fr/fr_FR/upmc/medium/MODEL_CARD">Piper UPMC</a>, basé sur les jeux vocaux Jessica et Pierre (CC BY-SA 4.0).</p></main><script>
+"use strict";
+const $=id=>document.getElementById(id);
+const audio=$("audio"), picker=$("episode"), holder=$("cues"), note=$("note"), follow=$("follow");
+const demo={file:"demo/brief-deux-voix.mp3",transcript:"demo/brief-deux-voix.json",title:"Démo · deux voix (1 min)"};
+let list=[], cues=[], rows=[], active=-1, request=0;
+function timestamp(ms){const sec=Math.floor(ms/1000);return Math.floor(sec/60)+":"+String(sec%60).padStart(2,"0");}
+function sync(){
+ const now=audio.currentTime*1000;
+ let lo=0,hi=cues.length;
+ while(lo<hi){const mid=(lo+hi)>>1;if(cues[mid].start<=now)lo=mid+1;else hi=mid;}
+ const next=lo-1;
+ if(next===active)return;
+ if(rows[active])rows[active].removeAttribute("aria-current");
+ active=next;
+ const row=rows[active];
+ if(!row)return;
+ row.setAttribute("aria-current","true");
+ if(follow.checked){holder.scrollTop+=row.getBoundingClientRect().top-holder.getBoundingClientRect().top-holder.clientHeight*.23;}
+}
+async function select(item){
+ const token=++request;
+ audio.pause();audio.src=item.file; $("download").href=item.file;
+ cues=[];rows=[];active=-1;holder.replaceChildren();holder.scrollTop=0;follow.disabled=true;
+ if(!item.transcript){note.textContent="Le texte synchronisé n’est pas disponible pour cet épisode.";return;}
+ note.textContent="Chargement du texte…";
+ try{
+  const res=await fetch(item.transcript);if(!res.ok)throw Error("transcript");
+  const data=await res.json();if(token!==request)return;
+  if(!Array.isArray(data)||!data.length)throw Error("transcript");
+  cues=data;
+  rows=cues.map(c=>{
+   const b=document.createElement("button"),m=document.createElement("span"),t=document.createElement("span");
+   b.className="cue";b.type="button";m.className="meta";m.textContent=timestamp(c.start)+(c.speaker?" · "+c.speaker:"");t.textContent=c.text;
+   b.append(m,t);b.addEventListener("click",()=>{audio.currentTime=c.start/1000;audio.play().catch(()=>{});sync();});return b;
+  });
+  holder.append(...rows);follow.disabled=false;note.textContent="Sélectionne un passage pour l’écouter.";sync();
+ }catch{if(token===request)note.textContent="Le texte n’a pas pu être chargé.";}
+}
+for(const ev of ["timeupdate","seeked","loadedmetadata"])audio.addEventListener(ev,sync);
+picker.addEventListener("change",()=>select(list[Number(picker.value)]));
+(async()=>{
+ try{
+  const res=await fetch("episodes.json",{cache:"no-cache"});if(!res.ok)throw Error("episodes");
+  const records=await res.json();
+  list=records.filter(r=>/^\d{4}-\d{2}-\d{2}\.mp3$/.test(r.file)).map(r=>({...r,file:"episodes/"+r.file}));
+ }catch{list=[{file:"latest.mp3",title:"Dernier épisode"}];}
+ list.push(demo);
+ list.forEach((v,i)=>{const o=document.createElement("option");o.value=i;o.textContent=v.title;picker.append(o);});
+ const query=new URLSearchParams(location.search);
+ picker.value=query.has("demo")?String(list.length-1):"0";select(list[Number(picker.value)]);
+})();
+</script></body></html>
