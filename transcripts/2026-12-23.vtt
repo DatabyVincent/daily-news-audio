@@ -1,0 +1,511 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.113
+<v Clara>Bonjour à toutes et à tous.</v>
+
+00:00:02.243 --> 00:00:06.330
+<v Clara>Nous sommes le mercredi 23 décembre 2026.</v>
+
+00:00:06.460 --> 00:00:08.596
+<v Clara>Bienvenue dans Le Brief du Matin.</v>
+
+00:00:08.726 --> 00:00:13.846
+<v Clara>Julien et moi sommes deux voix synthétiques qui vous accompagnent dans ce tour de l'actualité.</v>
+
+00:00:13.976 --> 00:00:21.104
+<v Clara>Aujourd'hui, on va parler de puces électroniques, de marchés financiers, de logiciels de gestion et de cybersécurité.</v>
+
+00:00:21.234 --> 00:00:27.492
+<v Clara>Puis nous verrons comment alimenter un effort sportif de longue durée, avant de plonger dans les profondeurs de l'océan.</v>
+
+00:00:27.812 --> 00:00:33.815
+<v Julien>Et le fil conducteur de cette édition, c'est la différence entre une promesse et sa réalisation.</v>
+
+00:00:33.944 --> 00:00:40.829
+<v Julien>Une commande annoncée, un projet de loi ou une acquisition envisagée ne sont pas encore des résultats définitifs.</v>
+
+00:00:41.149 --> 00:00:43.378
+<v Clara>Commençons justement par Intel.</v>
+
+00:00:43.508 --> 00:00:54.886
+<v Clara>Dans une enquête publiée le 22 décembre, Reuters rapporte que le fabricant américain a obtenu des engagements d'achat portant sur plus de deux millions d'accélérateurs d'intelligence artificielle en Chine.</v>
+
+00:00:55.206 --> 00:00:58.457
+<v Julien>C'est potentiellement une ouverture commerciale importante.</v>
+
+00:00:58.587 --> 00:01:03.359
+<v Julien>Intel est historiquement associé aux processeurs centraux des ordinateurs.</v>
+
+00:01:03.489 --> 00:01:09.828
+<v Julien>Mais dans l'intelligence artificielle moderne, les accélérateurs spécialisés ont pris une place considérable.</v>
+
+00:01:10.148 --> 00:01:13.932
+<v Clara>Pourquoi ne suffit-il pas d'utiliser les processeurs habituels ?</v>
+
+00:01:14.252 --> 00:01:18.699
+<v Julien>Imagine que tu doives effectuer une immense quantité de petits calculs similaires.</v>
+
+00:01:18.829 --> 00:01:22.312
+<v Julien>Un accélérateur permet d'en traiter beaucoup simultanément.</v>
+
+00:01:22.442 --> 00:01:28.735
+<v Julien>C'est particulièrement utile lorsqu'un modèle d'intelligence artificielle doit manipuler de grandes matrices de nombres.</v>
+
+00:01:29.055 --> 00:01:33.269
+<v Clara>Le produit dont il est question chez Intel s'appelle Crescent Island.</v>
+
+00:01:33.399 --> 00:01:40.110
+<v Clara>Selon Reuters, des groupes chinois comme Alibaba, Tencent et ByteDance figurent parmi les clients intéressés.</v>
+
+00:01:40.240 --> 00:01:47.055
+<v Clara>Les indications de prix recueillies par l'agence donnent une valeur potentielle de seize à vingt-deux milliards de dollars.</v>
+
+00:01:47.375 --> 00:01:50.138
+<v Julien>Potentielle, c'est le mot essentiel.</v>
+
+00:01:50.268 --> 00:01:54.273
+<v Julien>Les informations recueillies divergent sur le caractère ferme des commandes.</v>
+
+00:01:54.403 --> 00:01:59.152
+<v Julien>Il serait donc prématuré de comptabiliser cette somme comme un chiffre d'affaires acquis.</v>
+
+00:01:59.472 --> 00:02:04.673
+<v Clara>Il faut aussi fabriquer les puces, les livrer et obtenir les autorisations nécessaires.</v>
+
+00:02:04.803 --> 00:02:10.202
+<v Clara>Et pour les clients, acheter un accélérateur ne suffit pas à construire un service performant.</v>
+
+00:02:10.522 --> 00:02:11.613
+<v Julien>Tout à fait.</v>
+
+00:02:11.743 --> 00:02:18.430
+<v Julien>Il faut des logiciels compatibles, des ingénieurs formés, une infrastructure réseau et une capacité électrique adaptée.</v>
+
+00:02:18.560 --> 00:02:24.632
+<v Julien>Une entreprise qui change de fournisseur doit parfois réécrire ou optimiser une partie de ses applications.</v>
+
+00:02:24.952 --> 00:02:28.633
+<v Clara>Intel bénéficie néanmoins d'une situation particulière.</v>
+
+00:02:28.763 --> 00:02:33.058
+<v Clara>Nvidia a suspendu certaines livraisons destinées au marché chinois.</v>
+
+00:02:33.188 --> 00:02:38.006
+<v Clara>Cela ouvre un espace commercial, sans garantir qu'il restera ouvert.</v>
+
+00:02:38.326 --> 00:02:41.275
+<v Julien>D'autant que les restrictions américaines évoluent.</v>
+
+00:02:41.405 --> 00:02:45.074
+<v Julien>La question dépasse désormais la vente d'un composant physique.</v>
+
+00:02:45.204 --> 00:02:48.931
+<v Julien>Elle concerne aussi l'accès à la puissance de calcul elle-même.</v>
+
+00:02:49.251 --> 00:02:51.909
+<v Clara>Justement, direction le Japon.</v>
+
+00:02:52.039 --> 00:03:03.731
+<v Clara>Reuters indique le 22 décembre que le gouvernement japonais envisage de modifier sa législation sur les échanges internationaux en 2027 pour mieux contrôler certains usages étrangers de ses centres de données.</v>
+
+00:03:04.051 --> 00:03:06.988
+<v Julien>Pour comprendre ce projet, prenons un exemple.</v>
+
+00:03:07.118 --> 00:03:11.449
+<v Julien>Une entreprise située dans un pays peut louer des serveurs dans un autre pays.</v>
+
+00:03:11.579 --> 00:03:17.581
+<v Julien>Les machines restent physiquement à l'étranger, mais l'entreprise peut utiliser leur puissance à distance.</v>
+
+00:03:17.901 --> 00:03:20.084
+<v Clara>C'est le principe du cloud.</v>
+
+00:03:20.214 --> 00:03:29.084
+<v Clara>Et cela soulève une question réglementaire : comment encadrer l'utilisation d'une technologie sensible quand elle ne franchit pas matériellement une frontière ?</v>
+
+00:03:29.404 --> 00:03:32.527
+<v Julien>Le projet japonais vise précisément cette situation.</v>
+
+00:03:32.657 --> 00:03:40.482
+<v Julien>D'après les informations de Reuters, il ne s'agirait ni d'une interdiction générale ni d'une mesure visant explicitement un pays particulier.</v>
+
+00:03:40.612 --> 00:03:44.884
+<v Julien>Les usages commerciaux ordinaires ne seraient pas concernés de la même manière.</v>
+
+00:03:45.204 --> 00:03:49.395
+<v Clara>Et ce n'est pas encore une nouvelle obligation applicable à toutes les entreprises.</v>
+
+00:03:49.525 --> 00:03:53.786
+<v Clara>Le texte doit évoluer avant que les modalités exactes soient connues.</v>
+
+00:03:54.106 --> 00:03:59.122
+<v Julien>Pour les responsables informatiques, cela illustre toutefois un changement important.</v>
+
+00:03:59.252 --> 00:04:05.939
+<v Julien>Le choix d'une région d'hébergement ne dépend plus seulement du prix, de la vitesse ou de la disponibilité des serveurs.</v>
+
+00:04:06.069 --> 00:04:09.331
+<v Julien>Il faut également tenir compte du cadre juridique.</v>
+
+00:04:09.651 --> 00:04:12.531
+<v Clara>On retrouve cette inquiétude aux États-Unis.</v>
+
+00:04:12.661 --> 00:04:18.686
+<v Clara>Le Congrès a approuvé un texte renforçant les contrôles sur certaines technologies destinées à la Chine.</v>
+
+00:04:18.816 --> 00:04:24.203
+<v Clara>Reuters rapportait le 22 décembre que la signature présidentielle restait incertaine.</v>
+
+00:04:24.523 --> 00:04:26.810
+<v Julien>Et les investisseurs ont réagi.</v>
+
+00:04:26.940 --> 00:04:35.439
+<v Julien>Mardi 22 décembre, le Nasdaq a perdu environ un virgule un pour cent et le S et P 500 environ zéro virgule quatre pour cent.</v>
+
+00:04:35.569 --> 00:04:38.564
+<v Julien>Le Dow Jones est resté pratiquement stable.</v>
+
+00:04:38.884 --> 00:04:41.810
+<v Clara>Une différence qui mérite une explication.</v>
+
+00:04:41.940 --> 00:04:45.632
+<v Clara>Pourquoi les trois indices ne suivent-ils pas exactement le même chemin ?</v>
+
+00:04:45.952 --> 00:04:49.969
+<v Julien>Parce qu'ils ne représentent pas les mêmes entreprises et ne leur donnent pas le même poids.</v>
+
+00:04:50.099 --> 00:04:54.627
+<v Julien>Le Nasdaq est particulièrement exposé aux grandes valeurs technologiques.</v>
+
+00:04:54.757 --> 00:04:58.913
+<v Julien>Une mauvaise séance des fabricants de puces peut donc l'affecter davantage.</v>
+
+00:04:59.233 --> 00:05:02.693
+<v Clara>Nvidia a aussi fait l'objet d'une décision distincte.</v>
+
+00:05:02.823 --> 00:05:15.478
+<v Clara>Le 22 décembre, l'agence S et P Global Ratings a abaissé sa note de crédit à double A moins, contre double A auparavant, en évoquant des problèmes de supervision de la direction et des investigations liées aux exportations.</v>
+
+00:05:15.798 --> 00:05:20.094
+<v Julien>Attention à ne pas confondre note de crédit et recommandation boursière.</v>
+
+00:05:20.223 --> 00:05:25.587
+<v Julien>La première évalue principalement la capacité d'une entreprise à honorer ses engagements financiers.</v>
+
+00:05:25.717 --> 00:05:29.781
+<v Julien>Elle ne dit pas directement si son action est chère ou bon marché.</v>
+
+00:05:30.101 --> 00:05:32.771
+<v Clara>Et une note double A moins reste élevée.</v>
+
+00:05:32.901 --> 00:05:37.638
+<v Clara>La dégradation constitue néanmoins un signal sur l'évolution des risques perçus.</v>
+
+00:05:37.958 --> 00:05:41.650
+<v Julien>Un autre facteur a animé la séance : le pétrole.</v>
+
+00:05:41.780 --> 00:05:47.132
+<v Julien>Reuters rapporte une hausse de plus de trois pour cent, dans un contexte de tensions au Moyen-Orient.</v>
+
+00:05:47.262 --> 00:05:51.000
+<v Julien>Le Brent a terminé autour de quatre-vingt-quatorze dollars le baril.</v>
+
+00:05:51.320 --> 00:05:53.492
+<v Clara>Cela nous ramène à l'inflation.</v>
+
+00:05:53.621 --> 00:06:00.297
+<v Clara>Le pétrole intervient dans les transports, dans certains procédés industriels et dans la production de nombreux biens.</v>
+
+00:06:00.427 --> 00:06:03.864
+<v Clara>Une hausse durable peut donc finir par peser sur les prix.</v>
+
+00:06:04.184 --> 00:06:08.340
+<v Julien>Mais une seule séance ne suffit pas à établir une tendance durable.</v>
+
+00:06:08.470 --> 00:06:14.867
+<v Julien>Les investisseurs attendent aussi la publication américaine des prix de la consommation personnelle prévue ce mercredi.</v>
+
+00:06:14.997 --> 00:06:19.618
+<v Julien>Elle apportera un nouvel élément pour comprendre la politique monétaire.</v>
+
+00:06:19.938 --> 00:06:24.803
+<v Clara>Passons maintenant à une actualité qui concerne directement les entreprises françaises.</v>
+
+00:06:24.933 --> 00:06:31.109
+<v Clara>Le 22 décembre, SAP et Pigment ont annoncé des négociations exclusives en vue d'une acquisition.</v>
+
+00:06:31.429 --> 00:06:35.701
+<v Julien>Pigment est une entreprise de logiciels de planification fondée à Paris.</v>
+
+00:06:35.831 --> 00:06:42.171
+<v Julien>Son domaine, c'est notamment la préparation des budgets, des prévisions commerciales et des scénarios financiers.</v>
+
+00:06:42.491 --> 00:06:47.761
+<v Clara>Concrètement, imaginons une entreprise qui prévoit de recruter cinquante personnes l'année prochaine.</v>
+
+00:06:47.891 --> 00:06:55.984
+<v Clara>Elle doit savoir combien cela coûtera, quel chiffre d'affaires supplémentaire sera nécessaire et si sa trésorerie permettra de financer le projet.</v>
+
+00:06:56.304 --> 00:07:00.425
+<v Julien>Et si les ventes ralentissent, elle voudra comparer plusieurs scénarios.</v>
+
+00:07:00.555 --> 00:07:06.023
+<v Julien>Reporter certains recrutements, modifier ses investissements ou réviser ses objectifs.</v>
+
+00:07:06.153 --> 00:07:10.414
+<v Julien>La planification consiste à relier toutes ces hypothèses entre elles.</v>
+
+00:07:10.734 --> 00:07:16.609
+<v Clara>SAP dispose déjà d'une présence importante dans les systèmes de gestion des entreprises.</v>
+
+00:07:16.739 --> 00:07:23.333
+<v Clara>Rapprocher la planification et les données opérationnelles pourrait réduire les échanges manuels entre plusieurs applications.</v>
+
+00:07:23.653 --> 00:07:28.622
+<v Julien>C'est une ambition intéressante, mais la qualité des données reste déterminante.</v>
+
+00:07:28.752 --> 00:07:39.155
+<v Julien>Si les équipes commerciales utilisent une définition du chiffre d'affaires différente de celle des équipes financières, l'intelligence artificielle ne résoudra pas magiquement le désaccord.</v>
+
+00:07:39.475 --> 00:07:44.270
+<v Clara>Il faut définir les règles de calcul, les responsabilités et les droits d'accès.</v>
+
+00:07:44.400 --> 00:07:47.720
+<v Clara>Il faut aussi distinguer les données réelles des prévisions.</v>
+
+00:07:47.850 --> 00:07:56.070
+<v Clara>Un agent qui propose un budget ne devrait pas pouvoir engager une dépense simplement parce qu'il a calculé qu'elle était pertinente.</v>
+
+00:07:56.390 --> 00:08:03.484
+<v Julien>Le Wall Street Journal rappelle que Pigment avait été valorisée deux milliards trois cents millions de dollars lors d'une levée de fonds en octobre.</v>
+
+00:08:03.614 --> 00:08:10.684
+<v Julien>Ce montant n'est pas le prix de l'acquisition envisagée, dont les conditions financières n'ont pas été rendues publiques par les entreprises.</v>
+
+00:08:11.004 --> 00:08:18.678
+<v Clara>La finalisation est envisagée au premier semestre 2027, sous réserve des consultations et autorisations nécessaires.</v>
+
+00:08:18.808 --> 00:08:24.718
+<v Clara>Pour les clients, il faudra notamment surveiller la continuité des produits et les conditions d'intégration.</v>
+
+00:08:25.038 --> 00:08:28.335
+<v Julien>Et cela nous amène naturellement à la cybersécurité.</v>
+
+00:08:28.465 --> 00:08:34.862
+<v Julien>Car plus les agents logiciels peuvent agir dans les systèmes d'une entreprise, plus leurs permissions deviennent importantes.</v>
+
+00:08:35.182 --> 00:08:47.698
+<v Clara>Le média spécialisé IT Pro rapporte le 22 décembre qu'Arctic Wolf prévoit d'acquérir RAD Security afin d'étendre ses capacités de protection des applications et agents d'intelligence artificielle.</v>
+
+00:08:48.018 --> 00:08:55.204
+<v Julien>Historiquement, la sécurité informatique s'intéressait beaucoup aux postes de travail, aux réseaux et aux identités humaines.</v>
+
+00:08:55.334 --> 00:09:03.844
+<v Julien>Les services automatisés ajoutent une autre catégorie d'acteurs : des logiciels capables de déclencher des opérations en utilisant leurs propres autorisations.</v>
+
+00:09:04.164 --> 00:09:07.636
+<v Clara>Prenons un assistant chargé de traiter des demandes de remboursement.</v>
+
+00:09:07.766 --> 00:09:13.222
+<v Clara>Il peut consulter une facture, vérifier certaines règles et préparer une décision.</v>
+
+00:09:13.352 --> 00:09:17.161
+<v Clara>Mais doit-il pouvoir modifier les coordonnées bancaires du fournisseur ?</v>
+
+00:09:17.481 --> 00:09:20.905
+<v Julien>Probablement pas si cette action ne fait pas partie de sa mission.</v>
+
+00:09:21.035 --> 00:09:26.388
+<v Julien>C'est le principe du moindre privilège : ne donner que les droits nécessaires à une tâche précise.</v>
+
+00:09:26.708 --> 00:09:29.285
+<v Clara>Et conserver une trace des opérations.</v>
+
+00:09:29.415 --> 00:09:30.936
+<v Clara>Qui a demandé quoi ?</v>
+
+00:09:31.066 --> 00:09:33.167
+<v Clara>Quel système a répondu ?</v>
+
+00:09:33.297 --> 00:09:35.770
+<v Clara>Quelle décision a été validée ?</v>
+
+00:09:35.900 --> 00:09:41.136
+<v Clara>Ce sont des informations essentielles pour comprendre une erreur et en limiter les conséquences.</v>
+
+00:09:41.456 --> 00:09:45.787
+<v Julien>L'acquisition envisagée illustre l'intérêt commercial pour ce domaine.</v>
+
+00:09:45.917 --> 00:09:50.689
+<v Julien>Elle ne démontre pas à elle seule que les solutions proposées élimineront tous les risques.</v>
+
+00:09:50.819 --> 00:09:54.383
+<v Julien>Il faudra juger leur efficacité dans des situations concrètes.</v>
+
+00:09:54.703 --> 00:09:57.501
+<v Clara>Place maintenant à notre rubrique sportive.</v>
+
+00:09:57.631 --> 00:10:05.038
+<v Clara>Aujourd'hui, une question très pratique : pourquoi manger pendant un effort d'endurance, et comment déterminer la quantité adaptée ?</v>
+
+00:10:05.358 --> 00:10:10.791
+<v Julien>Nos muscles utilisent notamment des glucides et des lipides pour produire de l'énergie.</v>
+
+00:10:10.921 --> 00:10:15.089
+<v Julien>Les glucides sont stockés sous forme de glycogène dans les muscles et le foie.</v>
+
+00:10:15.219 --> 00:10:20.560
+<v Julien>Ces réserves sont limitées, et leur utilisation dépend de l'intensité de l'exercice.</v>
+
+00:10:20.880 --> 00:10:27.660
+<v Clara>Sur une sortie tranquille de quarante minutes, il n'est généralement pas nécessaire de consommer un gel énergétique.</v>
+
+00:10:27.790 --> 00:10:33.549
+<v Clara>En revanche, sur une sortie longue, une partie de l'énergie peut être apportée pendant l'effort.</v>
+
+00:10:33.869 --> 00:10:44.190
+<v Julien>Les recommandations publiées par l'American College of Sports Medicine et ses partenaires en 2016, ainsi que les repères de World Athletics, donnent des ordres de grandeur utiles.</v>
+
+00:10:44.320 --> 00:10:50.520
+<v Julien>Pour un effort d'une heure à deux heures et demie, on parle souvent de trente à soixante grammes de glucides par heure.</v>
+
+00:10:50.840 --> 00:10:59.164
+<v Clara>Au-delà de deux heures et demie, certains sportifs peuvent atteindre quatre-vingt-dix grammes par heure, notamment en combinant différentes sources de glucides.</v>
+
+00:10:59.294 --> 00:11:02.568
+<v Clara>Ce n'est pas un objectif obligatoire pour tout le monde.</v>
+
+00:11:02.888 --> 00:11:05.605
+<v Julien>Comment traduire ces chiffres dans la vie réelle ?</v>
+
+00:11:05.925 --> 00:11:11.230
+<v Clara>Prenons un gel contenant vingt-cinq grammes de glucides et une boisson qui en apporte trente-cinq.</v>
+
+00:11:11.360 --> 00:11:14.402
+<v Clara>Ensemble, ils représentent soixante grammes.</v>
+
+00:11:14.532 --> 00:11:19.223
+<v Clara>Mais il faut regarder les étiquettes, car la composition varie beaucoup selon les produits.</v>
+
+00:11:19.543 --> 00:11:23.316
+<v Julien>Et ne pas confondre le poids du produit avec le poids des glucides.</v>
+
+00:11:23.446 --> 00:11:28.009
+<v Julien>Un gel de quarante grammes ne contient pas forcément quarante grammes de glucides.</v>
+
+00:11:28.329 --> 00:11:32.253
+<v Clara>Pourquoi certaines boissons associent-elles glucose et fructose ?</v>
+
+00:11:32.573 --> 00:11:36.683
+<v Julien>Ces sucres peuvent emprunter des voies d'absorption intestinales différentes.</v>
+
+00:11:36.813 --> 00:11:41.677
+<v Julien>Leur association peut faciliter des apports plus élevés chez les sportifs qui les tolèrent.</v>
+
+00:11:41.807 --> 00:11:46.335
+<v Julien>Mais une dose excessive ou mal répartie peut provoquer des troubles digestifs.</v>
+
+00:11:46.655 --> 00:11:50.753
+<v Clara>Le meilleur moment pour expérimenter, c'est donc l'entraînement.</v>
+
+00:11:50.883 --> 00:11:58.500
+<v Clara>On peut commencer par des quantités modestes, réparties régulièrement, et observer sa digestion, son énergie et ses sensations.</v>
+
+00:11:58.820 --> 00:12:03.963
+<v Julien>Pour une épreuve de plusieurs heures, il est aussi utile de préparer un plan réaliste.</v>
+
+00:12:04.093 --> 00:12:06.194
+<v Julien>Combien de portions transporter ?</v>
+
+00:12:06.324 --> 00:12:07.648
+<v Julien>Où trouver de l'eau ?</v>
+
+00:12:07.778 --> 00:12:10.994
+<v Julien>Quels aliments restent agréables après plusieurs heures d'effort ?</v>
+
+00:12:11.314 --> 00:12:15.528
+<v Clara>Et ne pas oublier que l'hydratation constitue une question distincte.</v>
+
+00:12:15.658 --> 00:12:20.407
+<v Clara>Les besoins varient avec la température, la transpiration et l'intensité.</v>
+
+00:12:20.537 --> 00:12:23.706
+<v Clara>Boire excessivement peut également être dangereux.</v>
+
+00:12:23.836 --> 00:12:27.772
+<v Clara>Il n'existe pas un volume universel valable pour tous.</v>
+
+00:12:28.092 --> 00:12:33.560
+<v Julien>Le principe à retenir, c'est de préparer son ravitaillement comme on prépare son allure.</v>
+
+00:12:33.690 --> 00:12:39.692
+<v Julien>Progressivement, avec des essais, sans découvrir une nouvelle stratégie le jour de la compétition.</v>
+
+00:12:40.012 --> 00:12:42.172
+<v Clara>Terminons par notre découverte.</v>
+
+00:12:42.302 --> 00:12:48.490
+<v Clara>Imagine un paysage sous-marin dans lequel il fait complètement noir, à plusieurs kilomètres de profondeur.</v>
+
+00:12:48.620 --> 00:12:53.740
+<v Clara>Pourtant, des communautés animales y prospèrent autour de véritables cheminées naturelles.</v>
+
+00:12:54.060 --> 00:12:56.289
+<v Julien>Ce sont les sources hydrothermales.</v>
+
+00:12:56.419 --> 00:13:04.198
+<v Julien>En 1977, une expédition scientifique près des Galápagos a observé ces milieux et les organismes qui les entourent.</v>
+
+00:13:04.328 --> 00:13:09.842
+<v Julien>L'agence océanographique américaine NOAA raconte cette découverte dans ses ressources pédagogiques.</v>
+
+00:13:10.162 --> 00:13:12.426
+<v Clara>Comment ces cheminées se forment-elles ?</v>
+
+00:13:12.746 --> 00:13:21.593
+<v Julien>L'eau de mer pénètre dans les fractures de la croûte océanique, se réchauffe au contact de roches chaudes et remonte chargée en substances dissoutes.</v>
+
+00:13:21.723 --> 00:13:28.260
+<v Julien>Lorsque ce fluide rencontre l'eau froide, certains minéraux se déposent et construisent progressivement des structures.</v>
+
+00:13:28.580 --> 00:13:31.888
+<v Clara>Certaines sources émettent ainsi des panaches sombres.</v>
+
+00:13:32.018 --> 00:13:39.902
+<v Clara>Et malgré des températures pouvant dépasser trois cents degrés dans le fluide, la pression des grandes profondeurs empêche l'eau de bouillir comme dans une casserole.</v>
+
+00:13:40.222 --> 00:13:42.590
+<v Julien>Le plus fascinant reste la biologie.</v>
+
+00:13:42.720 --> 00:13:48.769
+<v Julien>À la surface, la lumière solaire permet aux plantes et aux algues de produire de la matière organique.</v>
+
+00:13:48.899 --> 00:13:54.588
+<v Julien>Dans ces écosystèmes profonds, des microorganismes exploitent plutôt l'énergie de réactions chimiques.</v>
+
+00:13:54.908 --> 00:13:57.462
+<v Clara>C'est ce qu'on appelle la chimiosynthèse.</v>
+
+00:13:57.592 --> 00:14:02.909
+<v Clara>Ces microorganismes peuvent nourrir directement ou indirectement d'autres organismes.</v>
+
+00:14:03.039 --> 00:14:07.683
+<v Clara>Certains animaux vivent même en association étroite avec des bactéries.</v>
+
+00:14:08.003 --> 00:14:12.032
+<v Julien>Cette découverte a élargi notre compréhension des milieux habitables.</v>
+
+00:14:12.162 --> 00:14:18.245
+<v Julien>Elle nourrit aussi les recherches sur les conditions qui pourraient permettre la vie ailleurs dans le système solaire.</v>
+
+00:14:18.375 --> 00:14:23.112
+<v Julien>Mais cela reste une piste scientifique, pas une preuve de vie extraterrestre.</v>
+
+00:14:23.432 --> 00:14:29.528
+<v Clara>Voilà une belle illustration de la différence entre ce que l'on observe et ce que l'on peut raisonnablement imaginer.</v>
+
+00:14:29.658 --> 00:14:32.490
+<v Clara>Merci d'avoir écouté Le Brief du Matin.</v>
+
+00:14:32.620 --> 00:14:37.171
+<v Clara>Nous vous souhaitons une excellente journée, et à demain pour une nouvelle édition.</v>
