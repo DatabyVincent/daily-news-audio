@@ -1,0 +1,481 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.067
+<v Clara>Bonjour à toutes et à tous.</v>
+
+00:00:02.197 --> 00:00:06.016
+<v Clara>Nous sommes le samedi 26 décembre 2026.</v>
+
+00:00:06.146 --> 00:00:08.294
+<v Clara>Bienvenue dans Le Brief du Matin.</v>
+
+00:00:08.424 --> 00:00:13.590
+<v Clara>Julien et moi sommes deux voix synthétiques qui vous accompagnent pour décrypter l'actualité.</v>
+
+00:00:13.720 --> 00:00:22.567
+<v Clara>Aujourd'hui, nous allons parler des assistants qui font nos achats, de la vie privée, du Japon et de la place de l'intelligence artificielle dans notre société.</v>
+
+00:00:22.887 --> 00:00:27.926
+<v Julien>Et après les marchés, nous retrouverons les sportifs avec une question intéressante.</v>
+
+00:00:28.056 --> 00:00:32.445
+<v Julien>Peut-on devenir un meilleur coureur sans augmenter son volume de course ?</v>
+
+00:00:32.575 --> 00:00:39.866
+<v Julien>Nous terminerons par un voyage sous terre, à la découverte d'une technique ancienne qui permet de transporter de l'eau sans pompe.</v>
+
+00:00:40.186 --> 00:00:41.985
+<v Clara>Commençons par Amazon.</v>
+
+00:00:42.115 --> 00:00:52.692
+<v Clara>Le Financial Times rapporte, ce 25 décembre, que le géant du commerce électronique discute avec Meta et OpenAI pour ouvrir son catalogue à leurs assistants intelligents.</v>
+
+00:00:52.822 --> 00:00:56.943
+<v Clara>Ces négociations ne constituent pas encore des accords définitifs.</v>
+
+00:00:57.073 --> 00:01:02.344
+<v Clara>Mais Amazon a déjà franchi une première étape avec la jeune entreprise Instinct.</v>
+
+00:01:02.664 --> 00:01:12.022
+<v Julien>Ce partenariat permet de recommander des articles disponibles chez Amazon, tout en conservant le passage en caisse sur le site ou dans l'application du commerçant.</v>
+
+00:01:12.152 --> 00:01:19.037
+<v Julien>Cela paraît assez anodin, mais c'est une évolution importante dans la manière dont les internautes pourraient faire leurs achats.</v>
+
+00:01:19.357 --> 00:01:29.283
+<v Clara>Jusqu'ici, quand je veux acheter un sac de randonnée, je consulte plusieurs sites, je sélectionne des filtres, je compare les caractéristiques et je lis des commentaires.</v>
+
+00:01:29.413 --> 00:01:35.044
+<v Clara>Avec un assistant, je pourrais simplement décrire mon besoin et lui demander de faire une sélection.</v>
+
+00:01:35.364 --> 00:01:36.641
+<v Julien>Exactement.</v>
+
+00:01:36.771 --> 00:01:44.027
+<v Julien>Imagine que tu lui indiques un budget, une distance de randonnée, la météo probable et le matériel que tu souhaites transporter.</v>
+
+00:01:44.157 --> 00:01:49.080
+<v Julien>Il pourrait réduire une centaine de références à quelques propositions pertinentes.</v>
+
+00:01:49.210 --> 00:01:54.980
+<v Julien>Mais la question essentielle devient alors celle des critères utilisés pour sélectionner ces produits.</v>
+
+00:01:55.300 --> 00:02:02.614
+<v Clara>Car le meilleur produit pour moi n'est pas nécessairement celui qui rapporte le plus au commerçant ou à l'entreprise qui fournit l'assistant.</v>
+
+00:02:02.744 --> 00:02:07.052
+<v Clara>Comment cette transformation pourrait-elle affecter les revenus des plateformes ?</v>
+
+00:02:07.372 --> 00:02:11.458
+<v Julien>Une boutique en ligne peut vendre des espaces publicitaires aux marques.</v>
+
+00:02:11.588 --> 00:02:17.741
+<v Julien>Plus les visiteurs parcourent les résultats, plus elle dispose d'occasions de leur présenter des produits sponsorisés.</v>
+
+00:02:17.871 --> 00:02:24.594
+<v Julien>Si une interface extérieure résume directement le catalogue, une partie de cette exposition disparaît potentiellement.</v>
+
+00:02:24.914 --> 00:02:27.445
+<v Clara>Et c'est aussi une question de données.</v>
+
+00:02:27.575 --> 00:02:31.859
+<v Clara>Le moteur de recherche interne d'un magasin connaît les produits que tu consultes.</v>
+
+00:02:31.989 --> 00:02:40.859
+<v Clara>Un assistant conversationnel pourrait connaître les raisons de ton achat, tes préférences et même les circonstances dans lesquelles tu comptes utiliser le produit.</v>
+
+00:02:41.179 --> 00:02:41.840
+<v Julien>Oui.</v>
+
+00:02:41.970 --> 00:02:44.420
+<v Julien>Il faut donc distinguer trois fonctions.</v>
+
+00:02:44.550 --> 00:02:49.717
+<v Julien>La découverte du produit, la décision d'achat et l'exécution de la transaction.</v>
+
+00:02:49.847 --> 00:02:52.830
+<v Julien>Elles étaient souvent regroupées sur un même site.</v>
+
+00:02:52.960 --> 00:02:59.357
+<v Julien>Demain, elles pourraient être réparties entre plusieurs entreprises, avec des intérêts économiques parfois opposés.</v>
+
+00:02:59.677 --> 00:03:04.913
+<v Clara>Pour les commerçants, cela signifie également que la qualité du catalogue devient déterminante.</v>
+
+00:03:05.043 --> 00:03:12.184
+<v Clara>Une fiche produit mal renseignée, un stock incorrect ou des conditions de retour ambiguës peuvent rendre une recommandation peu fiable.</v>
+
+00:03:12.504 --> 00:03:20.108
+<v Julien>C'est un bon exemple de la différence entre disposer d'une intelligence artificielle performante et disposer d'un système d'information performant.</v>
+
+00:03:20.238 --> 00:03:23.872
+<v Julien>L'un ne compense pas automatiquement les défauts de l'autre.</v>
+
+00:03:24.002 --> 00:03:30.109
+<v Julien>Et pour le moment, rien ne garantit que ces nouveaux parcours seront adoptés massivement par les consommateurs.</v>
+
+00:03:30.429 --> 00:03:35.212
+<v Clara>Restons dans les technologies du quotidien avec une décision judiciaire aux Pays-Bas.</v>
+
+00:03:35.342 --> 00:03:48.009
+<v Clara>Selon Reuters, repris dans l'édition du 25 décembre du Gulf Times, un tribunal néerlandais a ordonné jeudi 24 décembre la suspension immédiate des ventes des lunettes connectées de Meta dans le pays.</v>
+
+00:03:48.329 --> 00:03:53.402
+<v Julien>Il s'agit d'une décision provisoire motivée par les risques d'enregistrement discret de personnes.</v>
+
+00:03:53.532 --> 00:03:57.839
+<v Julien>Meta conteste cette appréciation et annonce vouloir faire appel.</v>
+
+00:03:57.969 --> 00:04:03.949
+<v Julien>Il ne faut donc pas interpréter cette décision comme une interdiction définitive de toutes les lunettes connectées en Europe.</v>
+
+00:04:04.269 --> 00:04:10.851
+<v Clara>Pourquoi ces appareils suscitent-ils un débat différent de celui des smartphones, qui possèdent eux aussi des caméras ?</v>
+
+00:04:11.171 --> 00:04:13.702
+<v Julien>Parce que leur forme change les signaux sociaux.</v>
+
+00:04:13.832 --> 00:04:19.266
+<v Julien>Lorsque quelqu'un tient un téléphone devant son visage, on peut souvent comprendre qu'il filme.</v>
+
+00:04:19.396 --> 00:04:23.633
+<v Julien>Des lunettes sont normalement un accessoire que l'on porte en permanence.</v>
+
+00:04:23.763 --> 00:04:30.428
+<v Julien>Les personnes autour du porteur peuvent avoir davantage de difficulté à identifier le moment où elles sont enregistrées.</v>
+
+00:04:30.748 --> 00:04:34.010
+<v Clara>Il existe pourtant des usages intéressants.</v>
+
+00:04:34.140 --> 00:04:41.837
+<v Clara>Filmer une promenade à vélo, documenter une réparation technique ou partager une expérience sans devoir tenir un appareil.</v>
+
+00:04:41.967 --> 00:04:46.902
+<v Clara>La question est donc de savoir comment préserver ces usages tout en respectant les autres.</v>
+
+00:04:47.222 --> 00:04:57.984
+<v Julien>Plusieurs pistes sont envisageables, comme améliorer les indicateurs d'enregistrement, limiter certaines fonctions dans des contextes sensibles ou réduire la quantité de données conservées.</v>
+
+00:04:58.114 --> 00:05:04.836
+<v Julien>Mais aucune solution technique ne dispense de réfléchir au consentement et aux règles applicables dans chaque situation.</v>
+
+00:05:05.156 --> 00:05:17.265
+<v Clara>Pour une entreprise qui envisage d'équiper ses techniciens, par exemple, il faudrait aussi déterminer qui peut accéder aux images, combien de temps elles sont conservées et comment protéger les informations confidentielles éventuellement visibles.</v>
+
+00:05:17.585 --> 00:05:18.688
+<v Julien>Tout à fait.</v>
+
+00:05:18.818 --> 00:05:25.424
+<v Julien>La confidentialité doit être intégrée à la conception du service, et pas seulement ajoutée après son lancement.</v>
+
+00:05:25.554 --> 00:05:33.623
+<v Julien>Le jugement néerlandais illustre les conséquences commerciales possibles lorsque l'acceptabilité sociale d'un produit devient un sujet juridique.</v>
+
+00:05:33.943 --> 00:05:36.915
+<v Clara>Passons maintenant à une actualité économique.</v>
+
+00:05:37.045 --> 00:05:43.326
+<v Clara>Le gouvernement japonais a approuvé vendredi 25 décembre son projet de budget pour l'exercice suivant.</v>
+
+00:05:43.456 --> 00:05:52.988
+<v Clara>Reuters rapporte un montant record de 151 700 milliards de yens, soit environ 937 milliards de dollars au taux de conversion retenu dans son article.</v>
+
+00:05:53.308 --> 00:05:58.161
+<v Julien>C'est une hausse importante par rapport au budget initial de l'exercice précédent.</v>
+
+00:05:58.291 --> 00:06:04.143
+<v Julien>Les autorités prévoient notamment davantage de dépenses publiques et des allégements fiscaux temporaires.</v>
+
+00:06:04.273 --> 00:06:08.824
+<v Julien>Elles comptent aussi sur des recettes fiscales élevées pour contenir les nouveaux emprunts.</v>
+
+00:06:09.144 --> 00:06:15.576
+<v Clara>Mais comment l'inflation peut-elle améliorer les recettes de l'État alors qu'elle pénalise souvent les ménages ?</v>
+
+00:06:15.896 --> 00:06:17.765
+<v Julien>Prenons un exemple fictif.</v>
+
+00:06:17.895 --> 00:06:22.063
+<v Julien>Un article coûte cent euros, puis son prix augmente à cent dix euros.</v>
+
+00:06:22.193 --> 00:06:30.819
+<v Julien>Si le taux de taxe reste identique, la recette fiscale liée à cette vente augmente aussi, à condition que le volume des ventes ne diminue pas.</v>
+
+00:06:30.949 --> 00:06:34.943
+<v Julien>Les revenus nominaux et les bénéfices peuvent également progresser.</v>
+
+00:06:35.263 --> 00:06:39.303
+<v Clara>Sauf que le gouvernement achète lui aussi des biens et des services.</v>
+
+00:06:39.433 --> 00:06:43.984
+<v Clara>Il paie des salariés, finance des infrastructures et verse des prestations.</v>
+
+00:06:44.114 --> 00:06:48.955
+<v Clara>Une hausse générale des prix peut donc finir par augmenter ses propres dépenses.</v>
+
+00:06:49.275 --> 00:06:51.133
+<v Julien>Voilà le paradoxe.</v>
+
+00:06:51.263 --> 00:06:56.685
+<v Julien>Certaines recettes peuvent réagir rapidement, alors que certaines charges augmentent avec retard.</v>
+
+00:06:56.815 --> 00:06:59.404
+<v Julien>Le financement de la dette en est un exemple.</v>
+
+00:06:59.534 --> 00:07:06.186
+<v Julien>Lorsqu'une ancienne obligation arrive à échéance, son remplacement peut coûter davantage si les taux ont monté entre-temps.</v>
+
+00:07:06.506 --> 00:07:14.355
+<v Clara>Le Japon est particulièrement intéressant parce qu'il a longtemps connu une inflation faible et des conditions monétaires très accommodantes.</v>
+
+00:07:14.485 --> 00:07:21.091
+<v Clara>Une modification durable de ces conditions oblige les investisseurs et les pouvoirs publics à revoir leurs hypothèses.</v>
+
+00:07:21.411 --> 00:07:29.654
+<v Julien>Reuters indique que les charges liées au service de la dette pourraient atteindre 34 700 milliards de yens pendant l'exercice 2027.</v>
+
+00:07:29.784 --> 00:07:34.184
+<v Julien>Il s'agit d'une prévision budgétaire, pas d'une dépense déjà réalisée.</v>
+
+00:07:34.314 --> 00:07:37.495
+<v Julien>Elle dépend notamment des conditions financières futures.</v>
+
+00:07:37.815 --> 00:07:43.283
+<v Clara>Et l'approbation du projet par le gouvernement ne signifie pas que tous ses effets économiques sont connus.</v>
+
+00:07:43.413 --> 00:07:49.845
+<v Clara>Il faudra observer les recettes réellement collectées, la croissance et les décisions de la banque centrale.</v>
+
+00:07:50.165 --> 00:07:59.419
+<v Julien>D'ailleurs, le 25 décembre, les marchés japonais et chinois ont reculé, selon Associated Press, dans un environnement marqué par les congés de Noël.</v>
+
+00:07:59.548 --> 00:08:02.869
+<v Julien>La plupart des grandes places occidentales étaient fermées.</v>
+
+00:08:02.999 --> 00:08:08.154
+<v Julien>Le Nikkei a perdu environ six dixièmes de pour cent et l'indice de Shanghai huit dixièmes.</v>
+
+00:08:08.474 --> 00:08:14.081
+<v Clara>Est-ce qu'une séance comme celle-ci nous apprend beaucoup sur les perspectives de 2027 ?</v>
+
+00:08:14.401 --> 00:08:15.725
+<v Julien>Pas nécessairement.</v>
+
+00:08:15.855 --> 00:08:19.477
+<v Julien>Pendant les fêtes, le nombre de participants peut être réduit.</v>
+
+00:08:19.607 --> 00:08:23.810
+<v Julien>Une variation ponctuelle ne suffit donc pas à établir une tendance durable.</v>
+
+00:08:23.940 --> 00:08:28.503
+<v Julien>Il faut aussi tenir compte du change lorsqu'on compare les performances internationales.</v>
+
+00:08:28.823 --> 00:08:38.505
+<v Clara>Par exemple, une action japonaise peut monter en yens, mais un investisseur qui mesure son patrimoine en euros peut obtenir une performance différente si le yen se déprécie.</v>
+
+00:08:38.635 --> 00:08:43.639
+<v Clara>La devise fait partie du résultat, sauf mécanisme de couverture adapté.</v>
+
+00:08:43.959 --> 00:08:48.162
+<v Julien>Et il faut distinguer le prix d'une action de la situation économique du pays.</v>
+
+00:08:48.292 --> 00:08:55.943
+<v Julien>Les grandes sociétés exportatrices peuvent avoir des intérêts différents de ceux des ménages qui consomment essentiellement sur le marché intérieur.</v>
+
+00:08:56.263 --> 00:09:00.837
+<v Clara>Avant de passer au sport, un dernier sujet sur l'intelligence artificielle.</v>
+
+00:09:00.967 --> 00:09:09.443
+<v Clara>Le pape Léon et le roi Charles ont tous deux évoqué les enjeux humains de cette technologie dans leurs messages de Noël du 25 décembre, rapporte Reuters.</v>
+
+00:09:09.763 --> 00:09:14.650
+<v Julien>Ces interventions ne sont ni des annonces réglementaires ni des résultats scientifiques.</v>
+
+00:09:14.780 --> 00:09:20.214
+<v Julien>Elles témoignent plutôt de la place que prend le débat technologique en dehors des entreprises spécialisées.</v>
+
+00:09:20.534 --> 00:09:27.175
+<v Clara>Le roi Charles a notamment insisté sur l'importance de ne pas laisser les progrès techniques effacer les valeurs humaines.</v>
+
+00:09:27.305 --> 00:09:34.747
+<v Clara>Le pape a également exprimé des inquiétudes concernant la manière dont les intérêts économiques peuvent affecter la dignité des personnes.</v>
+
+00:09:35.067 --> 00:09:38.991
+<v Julien>On peut traduire cette interrogation en une question très concrète.</v>
+
+00:09:39.121 --> 00:09:44.345
+<v Julien>Lorsqu'un service automatise une décision, qui reste responsable de cette décision ?</v>
+
+00:09:44.475 --> 00:09:52.893
+<v Julien>Dans le recrutement, par exemple, une recommandation algorithmique ne devrait pas empêcher de comprendre pourquoi une candidature a été écartée.</v>
+
+00:09:53.213 --> 00:10:03.975
+<v Clara>Et dans un service client, une automatisation peut être excellente pour traiter une demande simple, mais insuffisante lorsqu'une situation exceptionnelle exige une appréciation humaine.</v>
+
+00:10:04.105 --> 00:10:09.353
+<v Clara>Le véritable enjeu est de choisir ce que l'on délègue et ce que l'on conserve sous contrôle.</v>
+
+00:10:09.673 --> 00:10:13.365
+<v Julien>Ce n'est pas une opposition systématique entre humains et machines.</v>
+
+00:10:13.495 --> 00:10:22.423
+<v Julien>Un outil peut libérer du temps pour des tâches relationnelles, tout comme il peut dégrader un service si sa mise en place repose uniquement sur une logique de réduction des coûts.</v>
+
+00:10:22.743 --> 00:10:25.819
+<v Clara>Direction maintenant le terrain de sport.</v>
+
+00:10:25.949 --> 00:10:28.724
+<v Clara>Nous allons parler de l'économie de course.</v>
+
+00:10:28.854 --> 00:10:33.916
+<v Clara>Ce terme désigne la quantité d'énergie nécessaire pour maintenir une allure donnée.</v>
+
+00:10:34.046 --> 00:10:40.478
+<v Clara>Deux coureurs ayant une capacité cardiovasculaire comparable peuvent donc obtenir des résultats différents.</v>
+
+00:10:40.798 --> 00:10:43.921
+<v Julien>Imagine deux voitures roulant à la même vitesse.</v>
+
+00:10:44.051 --> 00:10:48.962
+<v Julien>Si l'une consomme moins de carburant, elle utilise plus efficacement ses ressources.</v>
+
+00:10:49.092 --> 00:10:56.012
+<v Julien>L'analogie est imparfaite, mais elle permet de comprendre pourquoi la consommation énergétique compte aussi chez le sportif.</v>
+
+00:10:56.332 --> 00:11:07.814
+<v Clara>Une revue systématique publiée en 2024 dans Sports Medicine, par Cristian Llanos-Lagos et ses collègues, a comparé différentes méthodes de renforcement musculaire chez des coureurs de demi-fond et de fond.</v>
+
+00:11:07.944 --> 00:11:11.880
+<v Clara>Les programmes étudiés duraient de six à vingt-quatre semaines.</v>
+
+00:11:12.200 --> 00:11:19.549
+<v Julien>Les chercheurs ont observé des améliorations de l'économie de course avec les charges élevées et certaines combinaisons de méthodes.</v>
+
+00:11:19.679 --> 00:11:28.200
+<v Julien>Les exercices pliométriques, qui sollicitent notamment les rebonds et les sauts, présentaient également des résultats favorables à certaines allures.</v>
+
+00:11:28.330 --> 00:11:30.861
+<v Julien>Les effets variaient selon les protocoles.</v>
+
+00:11:31.181 --> 00:11:41.445
+<v Clara>Une seconde synthèse des mêmes chercheurs, publiée la même année, indique que certaines méthodes peuvent améliorer la performance sans augmentation significative de la consommation maximale d'oxygène.</v>
+
+00:11:41.575 --> 00:11:47.647
+<v Clara>Autrement dit, on peut mieux exploiter ses capacités sans nécessairement modifier son plafond cardiovasculaire.</v>
+
+00:11:47.967 --> 00:11:52.820
+<v Julien>Alors, comment appliquer cela lorsqu'on court déjà plusieurs fois par semaine ?</v>
+
+00:11:53.140 --> 00:12:00.001
+<v Clara>Une possibilité consiste à introduire une séance de renforcement progressive, avec des mouvements adaptés à son niveau.</v>
+
+00:12:00.131 --> 00:12:05.007
+<v Clara>Des squats, des montées sur une marche et des extensions de mollets constituent des exemples.</v>
+
+00:12:05.137 --> 00:12:10.466
+<v Clara>L'objectif initial est de maîtriser les gestes, avant de chercher à augmenter la résistance.</v>
+
+00:12:10.786 --> 00:12:14.780
+<v Julien>Et il n'est pas nécessaire de terminer chaque série complètement épuisé.</v>
+
+00:12:14.910 --> 00:12:22.445
+<v Julien>Si la séance empêche de réaliser correctement l'entraînement de course suivant, son placement ou son volume mérite d'être revu.</v>
+
+00:12:22.765 --> 00:12:27.583
+<v Clara>Les études ne promettent pas un gain chronométrique précis à chaque personne.</v>
+
+00:12:27.713 --> 00:12:31.800
+<v Clara>Elles ne démontrent pas non plus qu'un seul programme conviendrait à tous.</v>
+
+00:12:31.930 --> 00:12:37.816
+<v Clara>L'expérience sportive, la récupération et les contraintes de chacun doivent guider la progression.</v>
+
+00:12:38.136 --> 00:12:46.147
+<v Julien>Une façon simple de suivre ses progrès consiste à comparer régulièrement une sortie effectuée sur un parcours similaire, à une allure comparable.</v>
+
+00:12:46.277 --> 00:12:53.847
+<v Julien>On peut observer ses sensations et sa fréquence cardiaque, en tenant compte du vent, de la température et de la fatigue.</v>
+
+00:12:54.167 --> 00:12:59.507
+<v Clara>Ce sont des indices pratiques, pas une mesure directe de l'économie de course en laboratoire.</v>
+
+00:12:59.637 --> 00:13:03.538
+<v Clara>Et surtout, le renforcement complète le travail d'endurance.</v>
+
+00:13:03.668 --> 00:13:08.718
+<v Clara>Il ne remplace ni les sorties longues, ni la récupération, ni la régularité.</v>
+
+00:13:09.038 --> 00:13:11.209
+<v Julien>Terminons par notre découverte.</v>
+
+00:13:11.339 --> 00:13:17.725
+<v Julien>Imagine une région désertique dans laquelle il faut acheminer de l'eau sur plusieurs kilomètres sans moteur électrique.</v>
+
+00:13:17.855 --> 00:13:19.213
+<v Julien>Comment procéder ?</v>
+
+00:13:19.533 --> 00:13:23.156
+<v Clara>En Iran, une technique ancienne répond à ce problème.</v>
+
+00:13:23.286 --> 00:13:24.690
+<v Clara>Ce sont les qanats.</v>
+
+00:13:24.820 --> 00:13:30.277
+<v Clara>L'UNESCO a inscrit onze exemples de ces ouvrages au patrimoine mondial en 2016.</v>
+
+00:13:30.597 --> 00:13:38.724
+<v Julien>Le principe repose sur une galerie souterraine légèrement inclinée, qui capte l'eau d'une réserve naturelle présente dans le sous-sol.</v>
+
+00:13:38.854 --> 00:13:45.251
+<v Julien>La différence d'altitude permet ensuite à l'eau de s'écouler naturellement jusqu'aux zones habitées ou cultivées.</v>
+
+00:13:45.571 --> 00:13:49.774
+<v Clara>Le trajet souterrain protège aussi l'eau d'une partie de l'évaporation.</v>
+
+00:13:49.904 --> 00:13:57.253
+<v Clara>Depuis la surface, on peut parfois apercevoir une succession de puits verticaux qui permettent notamment d'accéder à la galerie et de l'entretenir.</v>
+
+00:13:57.573 --> 00:14:00.859
+<v Julien>Ce qui me fascine, c'est la précision nécessaire.</v>
+
+00:14:00.989 --> 00:14:08.918
+<v Julien>Il faut connaître le relief, comprendre le comportement de l'eau et maintenir une pente suffisante sans provoquer un écoulement excessivement rapide.</v>
+
+00:14:09.238 --> 00:14:12.106
+<v Clara>Et ce patrimoine n'est pas uniquement technique.</v>
+
+00:14:12.236 --> 00:14:16.682
+<v Clara>L'UNESCO souligne l'importance des règles collectives de distribution de l'eau.</v>
+
+00:14:16.812 --> 00:14:19.645
+<v Clara>Construire une infrastructure est une chose.</v>
+
+00:14:19.775 --> 00:14:24.384
+<v Clara>Organiser son entretien et partager durablement la ressource en est une autre.</v>
+
+00:14:24.704 --> 00:14:29.511
+<v Julien>Les qanats ne sont évidemment pas une solution universelle à la sécheresse contemporaine.</v>
+
+00:14:29.641 --> 00:14:33.844
+<v Julien>Ils dépendent de la géologie et du renouvellement des réserves souterraines.</v>
+
+00:14:33.974 --> 00:14:39.976
+<v Julien>Mais ils montrent comment des générations ont associé connaissance du milieu et organisation collective.</v>
+
+00:14:40.296 --> 00:14:42.618
+<v Clara>Voilà une belle idée pour terminer.</v>
+
+00:14:42.748 --> 00:14:51.792
+<v Clara>Qu'il s'agisse d'intelligence artificielle, de finances publiques, de sport ou de gestion de l'eau, la performance d'un système ne se résume pas à sa puissance.</v>
+
+00:14:51.922 --> 00:14:56.566
+<v Clara>Elle dépend aussi de son efficacité, de son entretien et de ses limites.</v>
+
+00:14:56.886 --> 00:14:59.057
+<v Julien>Merci de nous avoir accompagnés.</v>
+
+00:14:59.187 --> 00:15:03.541
+<v Julien>Profitez bien de votre samedi et à très bientôt pour un nouveau Brief du Matin.</v>
+
+00:15:03.861 --> 00:15:06.218
+<v Clara>Bonne journée à toutes et à tous.</v>
