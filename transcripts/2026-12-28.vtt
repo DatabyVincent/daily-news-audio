@@ -1,0 +1,496 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.067
+<v Clara>Bonjour à toutes et à tous.</v>
+
+00:00:02.197 --> 00:00:05.749
+<v Clara>Nous sommes lundi vingt-huit décembre deux mille vingt-six.</v>
+
+00:00:05.879 --> 00:00:08.039
+<v Clara>Bienvenue dans Le Brief du Matin.</v>
+
+00:00:08.169 --> 00:00:13.312
+<v Clara>Cette semaine entre Noël et le Nouvel An, on pourrait penser que la technologie prend des vacances.</v>
+
+00:00:13.442 --> 00:00:14.522
+<v Clara>Pas vraiment !</v>
+
+00:00:14.652 --> 00:00:24.508
+<v Clara>Nous allons parler de mémoire pour l'intelligence artificielle, de commerce international, de sécurité informatique et de ce qu'il reste à surveiller en Bourse avant janvier.</v>
+
+00:00:24.638 --> 00:00:29.433
+<v Clara>Puis un détour par la récupération sportive et les estampes japonaises.</v>
+
+00:00:29.563 --> 00:00:34.997
+<v Clara>Vous écoutez deux voix de synthèse, Clara et Julien, pour vous accompagner dans l'actualité.</v>
+
+00:00:35.317 --> 00:00:37.581
+<v Julien>Et je te propose un fil conducteur.</v>
+
+00:00:37.711 --> 00:00:42.482
+<v Julien>Dans chacune de nos actualités, nous allons essayer de séparer trois choses.</v>
+
+00:00:42.612 --> 00:00:48.859
+<v Julien>Ce qui vient réellement de se passer, ce que les entreprises espèrent obtenir, et ce qui reste à démontrer.</v>
+
+00:00:48.988 --> 00:00:54.886
+<v Julien>C'est particulièrement important à cette période de l'année où les prévisions pour les douze prochains mois fleurissent.</v>
+
+00:00:55.206 --> 00:00:57.261
+<v Clara>Commençons en Corée du Sud.</v>
+
+00:00:57.391 --> 00:01:08.235
+<v Clara>Dimanche vingt-sept décembre, SK Hynix a annoncé avoir terminé le développement et entamé la production industrielle de sa nouvelle mémoire HBM quatre E, dans une configuration à huit couches.</v>
+
+00:01:08.365 --> 00:01:13.891
+<v Clara>Reuters souligne que le fournisseur de Nvidia cherche aussi à conserver son avance face à Samsung.</v>
+
+00:01:14.021 --> 00:01:20.035
+<v Clara>Julien, quand on parle d'intelligence artificielle, on entend surtout parler des processeurs.</v>
+
+00:01:20.165 --> 00:01:24.240
+<v Clara>Pourquoi une actualité sur la mémoire mérite-t-elle notre attention ?</v>
+
+00:01:24.560 --> 00:01:27.637
+<v Julien>Parce que le processeur n'est qu'une moitié de l'histoire.</v>
+
+00:01:27.767 --> 00:01:33.084
+<v Julien>Imagine un immense atelier avec des ouvriers capables de fabriquer très rapidement un produit.</v>
+
+00:01:33.214 --> 00:01:37.150
+<v Julien>Mais les matières premières arrivent dans de petits colis, au compte-gouttes.</v>
+
+00:01:37.280 --> 00:01:39.138
+<v Julien>Les ouvriers vont attendre.</v>
+
+00:01:39.268 --> 00:01:45.595
+<v Julien>Dans un serveur d'intelligence artificielle, les unités de calcul doivent recevoir des données en permanence.</v>
+
+00:01:45.725 --> 00:01:51.170
+<v Julien>Une partie de la performance dépend donc de la capacité à leur apporter ces données rapidement.</v>
+
+00:01:51.490 --> 00:01:57.005
+<v Clara>HBM, pour High Bandwidth Memory, signifie justement mémoire à haute bande passante.</v>
+
+00:01:57.135 --> 00:02:04.809
+<v Clara>Le principe consiste à superposer des composants mémoire et à les relier de façon très dense, à proximité des unités de calcul.</v>
+
+00:02:04.939 --> 00:02:11.185
+<v Clara>L'annonce de SK Hynix concerne une capacité de trente-deux gigaoctets pour le composant dont nous parlons.</v>
+
+00:02:11.315 --> 00:02:14.253
+<v Clara>Ce n'est pas la capacité totale d'un serveur.</v>
+
+00:02:14.382 --> 00:02:16.879
+<v Clara>Attention à ne pas confondre les deux.</v>
+
+00:02:17.199 --> 00:02:18.278
+<v Julien>Tout à fait.</v>
+
+00:02:18.408 --> 00:02:26.268
+<v Julien>Et plus les modèles manipulent des contextes importants ou servent beaucoup de requêtes simultanément, plus l'organisation de la mémoire devient essentielle.</v>
+
+00:02:26.398 --> 00:02:30.694
+<v Julien>Il peut être nécessaire de répartir le travail sur plusieurs accélérateurs.</v>
+
+00:02:30.824 --> 00:02:37.778
+<v Julien>Si une nouvelle génération de mémoire réduit certaines contraintes, les ingénieurs peuvent revoir la conception du système entier.</v>
+
+00:02:37.908 --> 00:02:43.400
+<v Julien>Mais aucun changement de composant ne suffit à lui seul à garantir une baisse du coût de chaque réponse.</v>
+
+00:02:43.720 --> 00:02:47.632
+<v Clara>Autre nuance : l'entreprise parle de démarrage de production.</v>
+
+00:02:47.762 --> 00:02:52.104
+<v Clara>Elle peut envoyer des pièces à ses clients qui les évaluent pour leurs futurs systèmes.</v>
+
+00:02:52.234 --> 00:02:59.584
+<v Clara>Cela ne veut pas dire que tous les grands clients ont déjà validé la technologie, ni que les volumes de vente de l'année prochaine sont connus.</v>
+
+00:02:59.904 --> 00:03:00.844
+<v Julien>Voilà.</v>
+
+00:03:00.974 --> 00:03:08.764
+<v Julien>Il existe une distance considérable entre un objet qui fonctionne dans une usine et un produit intégré à des dizaines de milliers de serveurs.</v>
+
+00:03:08.894 --> 00:03:17.044
+<v Julien>Pour un investisseur, il faut suivre le rendement de fabrication, les commandes réelles, les prix négociés et la capacité à fabriquer en quantité.</v>
+
+00:03:17.174 --> 00:03:26.590
+<v Julien>Pour une entreprise utilisatrice d'intelligence artificielle, mieux vaut regarder l'évolution du coût total par tâche et du temps de réponse plutôt que la seule fiche technique.</v>
+
+00:03:26.910 --> 00:03:30.207
+<v Clara>Restons dans cette industrie, mais changeons d'échelle.</v>
+
+00:03:30.337 --> 00:03:37.721
+<v Clara>Toujours ce dimanche, le ministère chinois du Commerce a indiqué que deux enquêtes sur des barrières commerciales américaines étaient terminées.</v>
+
+00:03:37.851 --> 00:03:41.357
+<v Clara>Selon Reuters, Pékin n'a pas dévoilé leurs conclusions.</v>
+
+00:03:41.487 --> 00:03:47.618
+<v Clara>Cette annonce intervient quelques jours après la prolongation de la trêve commerciale entre les États-Unis et la Chine.</v>
+
+00:03:47.938 --> 00:03:55.217
+<v Julien>Il serait tentant de dire que le fait de prolonger une trêve règle le problème commercial pour les six prochains mois.</v>
+
+00:03:55.347 --> 00:04:01.988
+<v Julien>En réalité, il faut distinguer le cadre tarifaire négocié et les autres instruments de politique commerciale.</v>
+
+00:04:02.118 --> 00:04:11.081
+<v Julien>Les restrictions à l'exportation de certaines technologies, les exigences administratives et les discussions sur les ressources stratégiques peuvent continuer à évoluer.</v>
+
+00:04:11.401 --> 00:04:14.141
+<v Clara>Prenons une situation très concrète.</v>
+
+00:04:14.271 --> 00:04:22.061
+<v Clara>Une entreprise européenne qui assemble du matériel informatique commande ses composants en Asie, parfois auprès de plusieurs intermédiaires.</v>
+
+00:04:22.191 --> 00:04:28.739
+<v Clara>Même si elle ne vend rien en Chine ou aux États-Unis, un changement chez l'un de ses fournisseurs peut perturber son planning.</v>
+
+00:04:29.059 --> 00:04:33.459
+<v Julien>Et c'est pourquoi les responsables des achats regardent au-delà du prix unitaire.</v>
+
+00:04:33.589 --> 00:04:36.341
+<v Julien>Combien de semaines pour recevoir les pièces ?</v>
+
+00:04:36.471 --> 00:04:39.838
+<v Julien>Existe-t-il un modèle de remplacement déjà validé ?</v>
+
+00:04:39.968 --> 00:04:44.159
+<v Julien>Dans quel pays est réellement effectuée chaque étape de fabrication ?</v>
+
+00:04:44.289 --> 00:04:47.052
+<v Julien>Avoir deux fournisseurs ne suffit pas toujours.</v>
+
+00:04:47.182 --> 00:04:49.910
+<v Julien>Ils peuvent dépendre de la même usine en amont.</v>
+
+00:04:50.040 --> 00:04:55.625
+<v Julien>Une cartographie de cette dépendance permet de comprendre les risques avant d'en subir les conséquences.</v>
+
+00:04:55.945 --> 00:05:02.156
+<v Clara>Pour l'instant, on ne peut pas déduire le contenu des conclusions chinoises ni affirmer qu'une nouvelle mesure vient d'être décidée.</v>
+
+00:05:02.286 --> 00:05:07.000
+<v Clara>Ce qui est établi, c'est la fin de ces enquêtes, sans publication de leurs résultats.</v>
+
+00:05:07.130 --> 00:05:11.298
+<v Clara>Nous suivrons les décisions concrètes plutôt que les intentions supposées.</v>
+
+00:05:11.618 --> 00:05:18.224
+<v Julien>Et cela nous amène à un sujet qui paraît complètement différent, mais qui relève lui aussi de la gestion des risques.</v>
+
+00:05:18.354 --> 00:05:23.137
+<v Julien>Que faire lorsque les capacités techniques avancent plus vite que notre manière de les encadrer ?</v>
+
+00:05:23.457 --> 00:05:25.396
+<v Clara>Tu veux parler de Google.</v>
+
+00:05:25.526 --> 00:05:38.517
+<v Clara>Dimanche soir, Reuters a rapporté que DeepMind mettait progressivement en place de nouveaux dispositifs de protection dans certains modèles Gemini pour limiter les usages susceptibles d'affaiblir des mécanismes cryptographiques répandus.</v>
+
+00:05:38.647 --> 00:05:42.943
+<v Clara>L'entreprise prévoit également de clarifier ses règles d'utilisation.</v>
+
+00:05:43.073 --> 00:05:51.432
+<v Clara>Elle précise vouloir maintenir des usages légitimes de défense informatique, dont l'adoption de la cryptographie dite post-quantique.</v>
+
+00:05:51.752 --> 00:05:55.200
+<v Julien>La cryptographie est un élément invisible du quotidien.</v>
+
+00:05:55.330 --> 00:06:03.097
+<v Julien>Elle intervient lorsque nous consultons nos comptes, lorsque des systèmes vérifient leur identité ou lorsqu'une entreprise protège ses échanges.</v>
+
+00:06:03.227 --> 00:06:08.939
+<v Julien>Ce qui intéresse les organisations, ce n'est pas seulement la robustesse mathématique d'un algorithme.</v>
+
+00:06:09.069 --> 00:06:15.316
+<v Julien>C'est la possibilité de continuer à protéger ces échanges lorsque les moyens de calcul et les méthodes d'analyse évoluent.</v>
+
+00:06:15.636 --> 00:06:22.346
+<v Clara>Le terme post-quantique peut donner l'impression que le sujet est réservé à un avenir de science-fiction.</v>
+
+00:06:22.476 --> 00:06:29.930
+<v Clara>Il désigne pourtant des méthodes cryptographiques conçues pour résister à des capacités de calcul futures, notamment quantiques.</v>
+
+00:06:30.060 --> 00:06:35.656
+<v Clara>Une transition de ce genre ne se résume pas à télécharger une nouvelle version d'un logiciel.</v>
+
+00:06:35.976 --> 00:06:39.807
+<v Julien>Imagine une entreprise possédant plusieurs centaines d'applications.</v>
+
+00:06:39.937 --> 00:06:43.641
+<v Julien>Pour l'une, le chiffrement est géré par une plateforme cloud.</v>
+
+00:06:43.771 --> 00:06:47.126
+<v Julien>Pour une autre, il fait partie d'un matériel ancien.</v>
+
+00:06:47.256 --> 00:06:50.820
+<v Julien>Dans une troisième, l'entreprise dépend d'un prestataire.</v>
+
+00:06:50.950 --> 00:06:58.578
+<v Julien>Il faut d'abord comprendre ce patrimoine, identifier qui maintient chaque système et prévoir les changements sans interrompre les services.</v>
+
+00:06:58.708 --> 00:07:05.697
+<v Julien>Le calendrier du remplacement dépend aussi de la durée pendant laquelle les informations doivent rester confidentielles.</v>
+
+00:07:06.017 --> 00:07:12.902
+<v Clara>Donc la question à poser à un responsable informatique ne serait pas : tout est-il post-quantique dès demain matin ?</v>
+
+00:07:13.032 --> 00:07:20.427
+<v Clara>Mais plutôt : savons-nous où se trouvent nos dépendances cryptographiques, quels sont nos plans de transition et qui est chargé de les mettre en œuvre ?</v>
+
+00:07:20.747 --> 00:07:21.920
+<v Julien>Précisément.</v>
+
+00:07:22.050 --> 00:07:28.888
+<v Julien>Et, pour revenir à l'annonce de Google, des garde-fous sur un assistant ne dispensent pas les entreprises de ces travaux.</v>
+
+00:07:29.018 --> 00:07:35.485
+<v Julien>Le renforcement des règles d'utilisation et la migration vers de nouvelles protections sont deux démarches complémentaires.</v>
+
+00:07:35.615 --> 00:07:43.080
+<v Julien>Nous n'avons aucune raison de prétendre que le déploiement annoncé rend, à lui seul, l'ensemble des systèmes actuels invulnérables.</v>
+
+00:07:43.400 --> 00:07:46.395
+<v Clara>Passons à la dernière semaine boursière de l'année.</v>
+
+00:07:46.525 --> 00:07:50.450
+<v Clara>Les marchés américains reprendront leur activité après Noël.</v>
+
+00:07:50.580 --> 00:08:00.820
+<v Clara>Selon une analyse de Reuters publiée le vingt-quatre décembre, les investisseurs vont notamment examiner cette semaine le compte rendu de la dernière réunion de la Réserve fédérale américaine.</v>
+
+00:08:00.949 --> 00:08:08.066
+<v Clara>Associated Press relève également que la semaine comporte peu de publications économiques et sera raccourcie par le jour de l'An.</v>
+
+00:08:08.386 --> 00:08:12.752
+<v Julien>Qu'est-ce qu'un compte rendu peut apporter de plus que la décision de taux déjà annoncée ?</v>
+
+00:08:12.882 --> 00:08:17.688
+<v Julien>Il donne du contexte sur la discussion entre les responsables de la politique monétaire.</v>
+
+00:08:17.818 --> 00:08:23.472
+<v Julien>Ils peuvent s'accorder sur une décision immédiate tout en divergeant sur ce qu'il convient de faire dans quelques mois.</v>
+
+00:08:23.602 --> 00:08:26.795
+<v Julien>Cette nuance peut avoir de l'importance pour les marchés.</v>
+
+00:08:27.115 --> 00:08:28.311
+<v Clara>Un exemple.</v>
+
+00:08:28.441 --> 00:08:33.213
+<v Clara>Une entreprise de technologie envisage de construire de nouvelles infrastructures.</v>
+
+00:08:33.342 --> 00:08:39.275
+<v Clara>Si elle doit emprunter davantage, le coût de son financement pèse sur la rentabilité des investissements.</v>
+
+00:08:39.405 --> 00:08:43.341
+<v Clara>Il faut également tenir compte du prix que ses clients accepteront de payer.</v>
+
+00:08:43.471 --> 00:08:48.498
+<v Clara>Les taux d'intérêt ne déterminent pas tout, mais ils modifient certaines hypothèses.</v>
+
+00:08:48.818 --> 00:08:55.029
+<v Julien>Il faut aussi résister à la tentation de tirer des conclusions définitives d'une poignée de séances pendant les vacances.</v>
+
+00:08:55.159 --> 00:09:01.127
+<v Julien>Certains investisseurs réduisent leurs opérations, d'autres ajustent leurs portefeuilles pour la clôture annuelle.</v>
+
+00:09:01.257 --> 00:09:06.574
+<v Julien>Dans un marché moins actif, une variation de cours peut être plus difficile à interpréter.</v>
+
+00:09:06.704 --> 00:09:10.907
+<v Julien>Une journée de hausse n'est pas nécessairement le début d'une tendance durable.</v>
+
+00:09:11.227 --> 00:09:14.733
+<v Clara>Et pour celles et ceux qui investissent à long terme ?</v>
+
+00:09:15.053 --> 00:09:20.998
+<v Julien>Le passage de décembre à janvier peut être l'occasion de revoir une méthode plutôt que de prédire une performance.</v>
+
+00:09:21.128 --> 00:09:24.622
+<v Julien>Est-ce que le portefeuille dépend excessivement d'un même secteur ?</v>
+
+00:09:24.752 --> 00:09:26.691
+<v Julien>Quel horizon a-t-on choisi ?</v>
+
+00:09:26.821 --> 00:09:32.730
+<v Julien>L'argent dont on pourrait avoir besoin à court terme est-il exposé à des fluctuations importantes ?</v>
+
+00:09:32.860 --> 00:09:38.259
+<v Julien>Ce sont des questions sur lesquelles on a davantage de prise que sur la direction du marché lundi matin.</v>
+
+00:09:38.579 --> 00:09:40.820
+<v Clara>Notre rubrique sportive maintenant.</v>
+
+00:09:40.950 --> 00:09:47.242
+<v Clara>On a souvent envie de profiter des vacances pour faire une grosse semaine de vélo, de course ou de musculation.</v>
+
+00:09:47.372 --> 00:09:51.726
+<v Clara>Mais les soirées sont aussi plus longues, les horaires plus irréguliers.</v>
+
+00:09:51.856 --> 00:09:54.747
+<v Clara>Comment concilier entraînement et sommeil ?</v>
+
+00:09:55.067 --> 00:10:05.655
+<v Julien>Une synthèse scientifique et des recommandations d'experts publiées en deux mille vingt et un dans le British Journal of Sports Medicine abordent précisément le sommeil des sportifs.</v>
+
+00:10:05.785 --> 00:10:09.942
+<v Julien>Elles soulignent que les besoins et les difficultés varient d'une personne à l'autre.</v>
+
+00:10:10.072 --> 00:10:16.480
+<v Julien>Des horaires matinaux, des compétitions tardives ou des déplacements peuvent réduire le temps disponible pour dormir.</v>
+
+00:10:16.610 --> 00:10:24.691
+<v Julien>Le problème n'est pas uniquement de savoir à quelle heure on s'endort, mais aussi de disposer d'une fenêtre suffisante et régulière pour récupérer.</v>
+
+00:10:25.011 --> 00:10:28.459
+<v Clara>Je pense à quelqu'un qui prévoit une sortie longue le matin.</v>
+
+00:10:28.589 --> 00:10:34.951
+<v Clara>Il programme son réveil à six heures, mais se couche plus tard que d'habitude parce qu'il passe du temps avec sa famille.</v>
+
+00:10:35.081 --> 00:10:40.549
+<v Clara>Ce n'est probablement pas la bonne journée pour ajouter une séance particulièrement intense.</v>
+
+00:10:40.869 --> 00:10:42.147
+<v Julien>Exactement.</v>
+
+00:10:42.277 --> 00:10:49.510
+<v Julien>On peut conserver le plaisir de sortir, ajuster la difficulté selon sa fatigue et remettre les intervalles intenses à plus tard.</v>
+
+00:10:49.640 --> 00:10:54.133
+<v Julien>Il ne faut pas transformer une mauvaise nuit isolée en diagnostic de surentraînement.</v>
+
+00:10:54.263 --> 00:11:02.877
+<v Julien>Mais si l'on accumule plusieurs nuits courtes, une sensation de fatigue inhabituelle et des performances en recul, c'est intéressant de revoir la charge globale.</v>
+
+00:11:03.197 --> 00:11:06.518
+<v Clara>Que nous apprend la recherche sur le fait de dormir davantage ?</v>
+
+00:11:06.838 --> 00:11:12.666
+<v Julien>La revue évoque entre autres une étude de petite taille chez des cyclistes et des triathlètes entraînés.</v>
+
+00:11:12.796 --> 00:11:18.241
+<v Julien>Une augmentation du temps de sommeil pendant trois nuits s'accompagnait d'une meilleure performance d'endurance.</v>
+
+00:11:18.371 --> 00:11:28.170
+<v Julien>C'est encourageant, mais l'étude ne permet pas de définir une durée idéale universelle, ni de savoir dans quelle mesure le bénéfice vient de la compensation d'un manque préalable.</v>
+
+00:11:28.490 --> 00:11:32.936
+<v Clara>Alors je propose une expérience toute simple pour le début de janvier.</v>
+
+00:11:33.066 --> 00:11:41.042
+<v Clara>Pendant une semaine, noter seulement l'heure de coucher, l'heure de lever, la sensation de fraîcheur au réveil et comment s'est passée la séance du jour.</v>
+
+00:11:41.172 --> 00:11:43.645
+<v Clara>Pas besoin d'un tableau de trente colonnes.</v>
+
+00:11:43.775 --> 00:11:45.865
+<v Clara>On cherche une tendance personnelle.</v>
+
+00:11:46.185 --> 00:11:47.369
+<v Julien>Très bonne idée.</v>
+
+00:11:47.499 --> 00:11:54.837
+<v Julien>Et si l'on utilise une montre sportive, son estimation du sommeil peut servir de repère complémentaire, pas de verdict.</v>
+
+00:11:54.967 --> 00:11:58.090
+<v Julien>Un chiffre imparfait ne doit pas annuler le ressenti.</v>
+
+00:11:58.220 --> 00:12:03.375
+<v Julien>La régularité des habitudes compte davantage que la poursuite d'un score quotidien parfait.</v>
+
+00:12:03.505 --> 00:12:11.550
+<v Julien>Quand les difficultés sont persistantes, un professionnel du sommeil pourra aider à distinguer un problème de rythme d'un trouble nécessitant une prise en charge.</v>
+
+00:12:11.870 --> 00:12:14.436
+<v Clara>Terminons avec quelque chose de visuel.</v>
+
+00:12:14.566 --> 00:12:19.175
+<v Clara>Connais-tu la célèbre grande vague de Kanagawa, de Katsushika Hokusai ?</v>
+
+00:12:19.305 --> 00:12:25.795
+<v Clara>Derrière ce dessin dont presque tout le monde reconnaît la silhouette se cache un savoir-faire collectif remarquable.</v>
+
+00:12:26.115 --> 00:12:26.789
+<v Julien>Oui.</v>
+
+00:12:26.919 --> 00:12:33.873
+<v Julien>Le Metropolitan Museum of Art explique que les estampes japonaises en couleurs de la tradition ukiyo-e étaient le fruit d'une collaboration.</v>
+
+00:12:34.003 --> 00:12:44.022
+<v Julien>Un artiste dessinait l'image, un graveur préparait les matrices en bois, un imprimeur déposait les couleurs et réalisait les impressions, tandis qu'un éditeur organisait la publication.</v>
+
+00:12:44.152 --> 00:12:50.062
+<v Julien>Le nom de l'artiste est souvent celui dont on se souvient, mais chacun intervenait dans le résultat final.</v>
+
+00:12:50.382 --> 00:12:54.097
+<v Clara>Et comment obtient-on plusieurs couleurs avec des blocs en bois ?</v>
+
+00:12:54.417 --> 00:12:59.258
+<v Julien>On prépare des blocs correspondant aux parties de l'image à imprimer avec différents pigments.</v>
+
+00:12:59.388 --> 00:13:04.915
+<v Julien>La difficulté consiste à replacer la feuille exactement au bon endroit pour chaque impression.</v>
+
+00:13:05.045 --> 00:13:13.497
+<v Julien>Imagine des couches transparentes successives : si l'une glisse légèrement, une bordure bleue peut se retrouver à côté de la ligne qu'elle devait suivre.</v>
+
+00:13:13.627 --> 00:13:19.130
+<v Julien>Les variations de pression et de pigmentation permettent aussi de créer des nuances délicates.</v>
+
+00:13:19.450 --> 00:13:23.014
+<v Clara>Ce procédé change notre regard sur la grande vague.</v>
+
+00:13:23.144 --> 00:13:26.488
+<v Clara>On ne voit plus seulement une composition spectaculaire.</v>
+
+00:13:26.618 --> 00:13:32.934
+<v Clara>On peut observer le contraste entre la montagne immobile au loin, les barques et la courbe énorme de la mer.</v>
+
+00:13:33.063 --> 00:13:40.378
+<v Clara>Et derrière cette composition, imaginer les gestes des artisans qui ont fabriqué des exemplaires à partir de matrices communes.</v>
+
+00:13:40.698 --> 00:13:45.249
+<v Julien>C'est un beau rappel que la reproductibilité ne signifie pas l'absence de savoir-faire.</v>
+
+00:13:45.379 --> 00:13:49.303
+<v Julien>Au contraire, elle repose sur une suite de gestes maîtrisés.</v>
+
+00:13:49.433 --> 00:13:56.469
+<v Julien>Si tu as quelques minutes aujourd'hui, cherche les estampes de Hokusai ou de Hiroshige dans les collections numériques des musées.</v>
+
+00:13:56.599 --> 00:14:01.777
+<v Julien>Observe d'abord le dessin en noir, puis les aplats de couleur et les dégradés.</v>
+
+00:14:01.907 --> 00:14:04.565
+<v Julien>C'est une autre manière de regarder une image.</v>
+
+00:14:04.885 --> 00:14:06.766
+<v Clara>On se quitte là-dessus.</v>
+
+00:14:06.896 --> 00:14:16.672
+<v Clara>Retenons que la prochaine génération de mémoire pour l'intelligence artificielle entre en production en Corée du Sud, mais que son succès commercial reste à mesurer.</v>
+
+00:14:16.802 --> 00:14:20.865
+<v Clara>Les relations commerciales sino-américaines demeurent à surveiller.</v>
+
+00:14:20.995 --> 00:14:27.323
+<v Clara>Google annonce de nouvelles protections et la dernière semaine des marchés sera l'occasion de relire les débats monétaires.</v>
+
+00:14:27.643 --> 00:14:33.761
+<v Julien>Et dans nos bonnes résolutions, gardons de la place pour le repos, la curiosité et la nuance.</v>
+
+00:14:33.891 --> 00:14:36.689
+<v Julien>Bonne dernière semaine de deux mille vingt-six !</v>
+
+00:14:37.009 --> 00:14:39.029
+<v Clara>Merci de nous avoir écoutés.</v>
+
+00:14:39.159 --> 00:14:41.539
+<v Clara>Rendez-vous demain dans Le Brief du Matin.</v>
