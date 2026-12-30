@@ -1,0 +1,487 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.682
+<v Clara>Bonjour et bienvenue dans Le Brief du Matin.</v>
+
+00:00:02.812 --> 00:00:06.655
+<v Clara>Nous sommes le jeudi 31 décembre 2026.</v>
+
+00:00:06.785 --> 00:00:16.270
+<v Clara>Pour cette dernière édition de l'année, nous allons parler de sécurité informatique, de semi-conducteurs, de voitures électriques et de politique monétaire.</v>
+
+00:00:16.400 --> 00:00:20.893
+<v Clara>Puis nous verrons si courir avec moins de glucides permet réellement de progresser.</v>
+
+00:00:21.023 --> 00:00:26.445
+<v Clara>Enfin, une découverte sur un objet que nous utilisons tous sans y penser : le mètre.</v>
+
+00:00:26.575 --> 00:00:29.628
+<v Clara>Julien et moi sommes des voix de synthèse.</v>
+
+00:00:29.948 --> 00:00:31.434
+<v Julien>Bonjour Clara.</v>
+
+00:00:31.564 --> 00:00:39.378
+<v Julien>Ce qui relie plusieurs nouvelles aujourd'hui, c'est la différence entre posséder une technologie et réussir à en tirer durablement de la valeur.</v>
+
+00:00:39.508 --> 00:00:43.908
+<v Julien>Une distinction particulièrement utile au moment de faire le bilan de l'année.</v>
+
+00:00:44.228 --> 00:00:45.958
+<v Clara>Commençons par Google.</v>
+
+00:00:46.088 --> 00:00:55.028
+<v Clara>Le 29 décembre, Alphabet a déclaré aux autorités boursières américaines une intrusion informatique survenue les 24 et 25 décembre.</v>
+
+00:00:55.158 --> 00:00:58.374
+<v Clara>Deux versions de ses modèles Gemini sont concernées.</v>
+
+00:00:58.504 --> 00:01:03.031
+<v Clara>Reuters a consacré une nouvelle analyse à cette affaire le 30 décembre.</v>
+
+00:01:03.351 --> 00:01:11.397
+<v Julien>L'entreprise indique qu'un intrus a copié du code depuis un environnement de test, en exploitant une faiblesse liée à un identifiant professionnel.</v>
+
+00:01:11.527 --> 00:01:16.926
+<v Julien>Elle ne signale pas de compromission des données des utilisateurs ou des données d'entraînement.</v>
+
+00:01:17.056 --> 00:01:21.224
+<v Julien>Mais la nature exacte des éléments copiés reste une question ouverte.</v>
+
+00:01:21.544 --> 00:01:26.199
+<v Clara>Pourquoi est-ce si important de distinguer les différentes sortes de données ?</v>
+
+00:01:26.519 --> 00:01:28.098
+<v Julien>Prenons une analogie.</v>
+
+00:01:28.228 --> 00:01:36.471
+<v Julien>Dans une usine, tu peux avoir le plan des machines, les réglages qui permettent de fabriquer un produit particulier, et les dossiers commerciaux des clients.</v>
+
+00:01:36.601 --> 00:01:39.214
+<v Julien>Ces trois ensembles n'ont pas la même fonction.</v>
+
+00:01:39.344 --> 00:01:48.910
+<v Julien>Pour une intelligence artificielle, le code logiciel, les paramètres appris pendant l'entraînement et les données des utilisateurs constituent aussi des catégories différentes.</v>
+
+00:01:49.230 --> 00:01:54.014
+<v Clara>Les paramètres appris, ce sont ces fameux poids dont on entend parler ?</v>
+
+00:01:54.334 --> 00:01:55.065
+<v Julien>Oui.</v>
+
+00:01:55.195 --> 00:01:58.724
+<v Julien>Ce sont des valeurs numériques ajustées au cours de l'entraînement.</v>
+
+00:01:58.854 --> 00:02:03.800
+<v Julien>Elles participent à la manière dont le modèle traite ses entrées et produit ses réponses.</v>
+
+00:02:03.930 --> 00:02:07.611
+<v Julien>Elles ne constituent pas à elles seules un service commercial complet.</v>
+
+00:02:07.740 --> 00:02:12.617
+<v Julien>Et rien ne permet d'affirmer ici que ces paramètres ont effectivement été dérobés.</v>
+
+00:02:12.937 --> 00:02:17.616
+<v Clara>Il faut donc résister à la tentation de tirer des conclusions définitives.</v>
+
+00:02:17.745 --> 00:02:22.180
+<v Clara>Le vol de code est annoncé, mais son impact économique précis ne l'est pas.</v>
+
+00:02:22.310 --> 00:02:31.657
+<v Clara>Pour les entreprises qui utilisent des outils d'intelligence artificielle, cette affaire rappelle aussi que la sécurité ne se limite pas à l'interface visible par le client.</v>
+
+00:02:31.977 --> 00:02:33.242
+<v Julien>Exactement.</v>
+
+00:02:33.372 --> 00:02:39.746
+<v Julien>Un environnement de développement ou de test mérite une protection proportionnée à la valeur de ce qu'il contient.</v>
+
+00:02:39.876 --> 00:02:45.019
+<v Julien>Il peut être tentant d'y appliquer des règles plus souples pour faciliter le travail des équipes.</v>
+
+00:02:45.149 --> 00:02:48.678
+<v Julien>Pourtant, des informations sensibles peuvent y circuler.</v>
+
+00:02:48.998 --> 00:02:52.923
+<v Clara>Et dans une entreprise classique, quelles questions faudrait-il poser ?</v>
+
+00:02:53.243 --> 00:02:56.064
+<v Julien>Qui peut accéder aux informations sensibles ?</v>
+
+00:02:56.194 --> 00:03:00.675
+<v Julien>Est-ce que ces accès restent nécessaires quand les collaborateurs changent de poste ?</v>
+
+00:03:00.805 --> 00:03:03.743
+<v Julien>Comment détecte-t-on une activité inhabituelle ?</v>
+
+00:03:03.873 --> 00:03:08.099
+<v Julien>Et surtout, sait-on réagir rapidement si un compte est compromis ?</v>
+
+00:03:08.229 --> 00:03:13.534
+<v Julien>Ces questions concernent autant les logiciels de gestion que les modèles d'intelligence artificielle.</v>
+
+00:03:13.854 --> 00:03:17.837
+<v Clara>Restons dans la technologie, mais partons maintenant en Asie.</v>
+
+00:03:17.967 --> 00:03:29.368
+<v Clara>Selon Reuters, deux concepteurs chinois de semi-conducteurs, CVA Innovation et XTX Technology, ont vu leur cours plus que doubler lors de leurs débuts à la Bourse de Hong Kong, le 30 décembre.</v>
+
+00:03:29.688 --> 00:03:32.636
+<v Julien>Une entrée en Bourse est un moment particulier.</v>
+
+00:03:32.766 --> 00:03:36.516
+<v Julien>Le prix initial résulte d'un processus de placement.</v>
+
+00:03:36.646 --> 00:03:40.919
+<v Julien>Ensuite, le marché confronte les ordres des acheteurs et des vendeurs.</v>
+
+00:03:41.049 --> 00:03:48.444
+<v Julien>Lorsque beaucoup d'investisseurs souhaitent acheter et que relativement peu de titres sont disponibles, le prix peut évoluer très vite.</v>
+
+00:03:48.764 --> 00:03:54.163
+<v Clara>Mais une hausse de cent pour cent ne signifie pas que les entreprises ont doublé leurs ventes en une journée.</v>
+
+00:03:54.483 --> 00:03:55.702
+<v Julien>Absolument.</v>
+
+00:03:55.832 --> 00:04:02.670
+<v Julien>Elle signifie que les investisseurs qui échangent ces titres acceptent de payer un prix beaucoup plus élevé que le prix d'introduction.</v>
+
+00:04:02.800 --> 00:04:07.607
+<v Julien>Les résultats commerciaux, eux, se mesurent sur des périodes bien plus longues.</v>
+
+00:04:07.927 --> 00:04:12.652
+<v Clara>Il y a également une distinction importante entre concevoir une puce et la fabriquer.</v>
+
+00:04:12.782 --> 00:04:19.458
+<v Clara>On parle souvent des semi-conducteurs comme d'un secteur unique, alors qu'il rassemble des métiers très différents.</v>
+
+00:04:19.778 --> 00:04:22.680
+<v Julien>Un concepteur définit les fonctions du circuit.</v>
+
+00:04:22.810 --> 00:04:26.595
+<v Julien>Une fonderie transforme cette conception en composants physiques.</v>
+
+00:04:26.725 --> 00:04:34.562
+<v Julien>D'autres spécialistes fournissent les machines, les matériaux, les logiciels de conception ou assurent l'assemblage et les tests.</v>
+
+00:04:34.692 --> 00:04:39.568
+<v Julien>Une entreprise peut exceller dans un maillon tout en dépendant de partenaires pour les autres.</v>
+
+00:04:39.888 --> 00:04:46.842
+<v Clara>Et cette spécialisation explique pourquoi la chaîne mondiale est difficile à reproduire intégralement dans un seul pays.</v>
+
+00:04:47.162 --> 00:04:54.825
+<v Julien>Il faut accumuler des connaissances, former des ingénieurs, construire des installations et maintenir une qualité industrielle constante.</v>
+
+00:04:54.955 --> 00:05:00.899
+<v Julien>L'argent est indispensable, mais il ne remplace pas instantanément des décennies d'expérience.</v>
+
+00:05:01.029 --> 00:05:07.577
+<v Julien>Les introductions en Bourse illustrent l'intérêt financier pour le secteur, pas la disparition de ces difficultés.</v>
+
+00:05:07.897 --> 00:05:17.336
+<v Clara>Pour juger la trajectoire de ces entreprises, les indicateurs les plus utiles seront donc leurs futurs revenus, leur capacité à conserver leurs clients et la rentabilité de leurs produits.</v>
+
+00:05:17.466 --> 00:05:23.411
+<v Clara>Passons maintenant à une autre industrie où les volumes comptent énormément : l'automobile électrique.</v>
+
+00:05:23.731 --> 00:05:36.037
+<v Julien>Le 30 décembre, Reuters a présenté des perspectives selon lesquelles Tesla pourrait mettre fin à une période de baisse de ses livraisons, grâce à une amélioration en Europe qui compenserait les reculs en Chine et aux États-Unis.</v>
+
+00:05:36.167 --> 00:05:42.065
+<v Julien>Attention, nous parlons d'une estimation, pas encore d'un bilan définitif des livraisons.</v>
+
+00:05:42.385 --> 00:05:45.369
+<v Clara>Ce contraste géographique est intéressant.</v>
+
+00:05:45.499 --> 00:05:50.584
+<v Clara>Pourquoi une même marque peut-elle connaître des trajectoires différentes d'un continent à l'autre ?</v>
+
+00:05:50.904 --> 00:05:54.189
+<v Julien>Parce que le marché automobile est profondément local.</v>
+
+00:05:54.319 --> 00:06:02.028
+<v Julien>Le prix de l'électricité, la fiscalité, les aides publiques, la concurrence et les habitudes de déplacement varient.</v>
+
+00:06:02.158 --> 00:06:06.025
+<v Julien>Un véhicule très compétitif dans un pays peut l'être beaucoup moins ailleurs.</v>
+
+00:06:06.345 --> 00:06:10.710
+<v Clara>Et le volume de livraisons ne raconte pas non plus toute l'histoire financière.</v>
+
+00:06:11.030 --> 00:06:17.880
+<v Julien>Imagine un constructeur qui vend cent voitures à quarante mille euros, puis cent dix voitures à trente-cinq mille euros.</v>
+
+00:06:18.010 --> 00:06:24.871
+<v Julien>Il livre davantage de véhicules, mais son chiffre d'affaires passe de quatre millions à trois millions huit cent cinquante mille euros.</v>
+
+00:06:25.001 --> 00:06:28.624
+<v Julien>Et nous n'avons même pas encore parlé du coût de fabrication.</v>
+
+00:06:28.944 --> 00:06:33.599
+<v Clara>Cet exemple est fictif, mais il montre bien pourquoi il faut lire les chiffres ensemble.</v>
+
+00:06:33.729 --> 00:06:39.523
+<v Clara>Les volumes, les prix moyens, les marges et les flux de trésorerie donnent chacun une partie de l'image.</v>
+
+00:06:39.843 --> 00:06:40.539
+<v Julien>Oui.</v>
+
+00:06:40.669 --> 00:06:47.600
+<v Julien>Et les activités futures, comme les services logiciels, doivent être distinguées des revenus effectivement réalisés.</v>
+
+00:06:47.730 --> 00:06:54.986
+<v Julien>Une perspective prometteuse peut justifier des investissements industriels sans garantir que leur rendement sera suffisant.</v>
+
+00:06:55.306 --> 00:06:58.975
+<v Clara>Justement, parlons du coût de ces investissements.</v>
+
+00:06:59.105 --> 00:07:05.247
+<v Clara>Le 30 décembre, la Réserve fédérale américaine a publié le compte rendu de sa dernière réunion.</v>
+
+00:07:05.377 --> 00:07:14.479
+<v Clara>D'après Reuters, une majorité de responsables envisageait de nouvelles hausses de taux en 2027, avec des préoccupations persistantes autour de l'inflation.</v>
+
+00:07:14.799 --> 00:07:19.188
+<v Julien>Ce document permet de comprendre les discussions internes de la banque centrale.</v>
+
+00:07:19.318 --> 00:07:23.056
+<v Julien>Il ne constitue pas un calendrier ferme des prochaines décisions.</v>
+
+00:07:23.186 --> 00:07:28.573
+<v Julien>Les données économiques publiées entre deux réunions peuvent modifier l'appréciation des responsables.</v>
+
+00:07:28.893 --> 00:07:34.965
+<v Clara>Pourquoi la banque centrale ne cherche-t-elle pas simplement à maintenir des taux bas pour encourager l'économie ?</v>
+
+00:07:35.285 --> 00:07:44.074
+<v Julien>Parce qu'un crédit moins cher peut soutenir la consommation et l'investissement, mais aussi alimenter une demande supérieure à la capacité de production.</v>
+
+00:07:44.204 --> 00:07:50.740
+<v Julien>Lorsque les prix augmentent durablement, la politique monétaire peut chercher à ralentir cette dynamique.</v>
+
+00:07:50.870 --> 00:07:54.771
+<v Julien>Le problème est que les effets ne sont ni immédiats ni uniformes.</v>
+
+00:07:55.091 --> 00:08:00.676
+<v Clara>Une petite entreprise qui renouvelle son emprunt peut ressentir rapidement une hausse du coût du crédit.</v>
+
+00:08:00.806 --> 00:08:07.795
+<v Clara>Un ménage qui rembourse un prêt à taux fixe peut, lui, ne constater aucun changement sur sa mensualité actuelle.</v>
+
+00:08:08.115 --> 00:08:13.339
+<v Julien>Et pour les actions, le mécanisme passe notamment par la valeur attribuée aux bénéfices futurs.</v>
+
+00:08:13.469 --> 00:08:20.377
+<v Julien>Cent euros reçus dans plusieurs années n'ont pas la même valeur aujourd'hui selon le rendement que l'on pourrait obtenir entre-temps.</v>
+
+00:08:20.507 --> 00:08:26.126
+<v Julien>Plus ce rendement de référence augmente, plus la valeur actuelle de ces bénéfices peut diminuer.</v>
+
+00:08:26.446 --> 00:08:29.326
+<v Clara>Cela nous conduit au dernier point d'actualité.</v>
+
+00:08:29.456 --> 00:08:34.146
+<v Clara>Mercredi 30 décembre, le marché américain a terminé en baisse.</v>
+
+00:08:34.276 --> 00:08:42.751
+<v Clara>Reuters indique un recul d'environ zéro virgule huit pour cent pour le S et P 500 et le Nasdaq, et de près d'un pour cent pour le Dow Jones.</v>
+
+00:08:42.881 --> 00:08:47.432
+<v Clara>Les entreprises de cybersécurité ont toutefois suscité davantage d'intérêt.</v>
+
+00:08:47.752 --> 00:08:52.710
+<v Julien>Ce contraste montre que les investisseurs peuvent réévaluer simultanément plusieurs secteurs.</v>
+
+00:08:52.840 --> 00:09:02.836
+<v Julien>Une inquiétude concernant la sécurité de l'intelligence artificielle peut peser sur certains développeurs de modèles tout en renforçant les anticipations de demande pour les solutions de protection.</v>
+
+00:09:02.966 --> 00:09:07.041
+<v Julien>Mais ces anticipations devront se traduire en contrats et en bénéfices.</v>
+
+00:09:07.361 --> 00:09:12.887
+<v Clara>À la veille de 2027, il faut aussi tenir compte du faible volume d'échanges pendant les fêtes.</v>
+
+00:09:13.017 --> 00:09:17.499
+<v Clara>Une séance ne suffit pas pour déterminer la tendance de l'année suivante.</v>
+
+00:09:17.819 --> 00:09:21.615
+<v Julien>Et pour un bilan annuel, il faut définir ce que l'on mesure.</v>
+
+00:09:21.745 --> 00:09:30.174
+<v Julien>Un indice exprimé en dollars, un placement détenu en euros et un portefeuille intégrant des dividendes ne produisent pas nécessairement le même résultat.</v>
+
+00:09:30.304 --> 00:09:36.678
+<v Julien>Même lorsque les actifs sous-jacents sont identiques, la devise et les frais peuvent modifier la performance observée.</v>
+
+00:09:36.998 --> 00:09:46.553
+<v Clara>Retenons donc trois distinctions : le prix d'une action n'est pas son chiffre d'affaires, une prévision n'est pas un résultat, et un compte rendu de banque centrale n'est pas une décision future.</v>
+
+00:09:46.873 --> 00:09:50.217
+<v Julien>Voilà de bonnes habitudes intellectuelles pour la nouvelle année.</v>
+
+00:09:50.347 --> 00:09:53.365
+<v Julien>Et elles fonctionnent aussi en matière de sport.</v>
+
+00:09:53.685 --> 00:09:58.132
+<v Clara>Parlons justement d'une idée très répandue chez les coureurs et les cyclistes.</v>
+
+00:09:58.262 --> 00:10:05.379
+<v Clara>S'entraîner avec peu de glucides permettrait de mieux utiliser ses graisses et donc de devenir plus performant en endurance.</v>
+
+00:10:05.509 --> 00:10:07.540
+<v Clara>Est-ce vraiment démontré ?</v>
+
+00:10:07.860 --> 00:10:12.168
+<v Julien>Il faut distinguer une adaptation métabolique et un résultat sportif.</v>
+
+00:10:12.298 --> 00:10:15.978
+<v Julien>Les muscles stockent des glucides sous forme de glycogène.</v>
+
+00:10:16.108 --> 00:10:23.597
+<v Julien>Lorsque ces réserves sont basses, l'organisme modifie notamment la manière dont il mobilise ses différentes sources d'énergie.</v>
+
+00:10:23.727 --> 00:10:28.080
+<v Julien>Cela peut influencer certains signaux impliqués dans les adaptations à l'entraînement.</v>
+
+00:10:28.400 --> 00:10:33.184
+<v Clara>Mais le fait de modifier un signal biologique ne garantit pas que l'on courra plus vite.</v>
+
+00:10:33.504 --> 00:10:45.427
+<v Julien>C'est précisément la question étudiée par Kasper Gejl et Lars Nybo dans une revue systématique publiée le 17 mai 2021 dans le Journal of the International Society of Sports Nutrition.</v>
+
+00:10:45.557 --> 00:10:51.165
+<v Julien>Leur analyse rassemble neuf études portant sur des sportifs d'endurance déjà bien entraînés.</v>
+
+00:10:51.295 --> 00:11:00.513
+<v Julien>Globalement, la restriction périodique des glucides n'a pas apporté de bénéfice de performance clairement établi par rapport à une alimentation suffisamment riche en glucides.</v>
+
+00:11:00.833 --> 00:11:07.021
+<v Clara>Ce n'est pas une étude publiée cette semaine, mais une référence scientifique utile pour comprendre le sujet.</v>
+
+00:11:07.151 --> 00:11:11.273
+<v Clara>Qu'est-ce que cela change concrètement dans une préparation sportive ?</v>
+
+00:11:11.593 --> 00:11:16.329
+<v Julien>Imagine une séance de fractionné où tu dois répéter plusieurs efforts rapides.</v>
+
+00:11:16.459 --> 00:11:21.974
+<v Julien>Si tes réserves énergétiques sont insuffisantes, tu risques de ne pas tenir l'intensité prévue.</v>
+
+00:11:22.104 --> 00:11:28.954
+<v Julien>Tu as peut-être stimulé certains mécanismes métaboliques, mais tu as aussi modifié la qualité du travail que tu voulais accomplir.</v>
+
+00:11:29.274 --> 00:11:32.908
+<v Clara>Et pour une sortie tranquille, le contexte est différent.</v>
+
+00:11:33.038 --> 00:11:37.461
+<v Clara>L'intensité est plus faible et les besoins immédiats ne sont pas les mêmes.</v>
+
+00:11:37.591 --> 00:11:42.038
+<v Clara>Cela ne veut pas dire pour autant qu'il faut volontairement se priver de nourriture.</v>
+
+00:11:42.358 --> 00:11:43.658
+<v Julien>Exactement.</v>
+
+00:11:43.788 --> 00:11:52.136
+<v Julien>Une personne qui prépare une épreuve longue doit aussi apprendre à boire et à manger pendant l'effort, en testant progressivement ce qu'elle tolère.</v>
+
+00:11:52.266 --> 00:11:58.059
+<v Julien>La nutrition fait partie de la préparation, au même titre que les chaussures ou le rythme de course.</v>
+
+00:11:58.379 --> 00:12:06.111
+<v Clara>Autre point important : manger moins de glucides pendant une période ne signifie pas automatiquement perdre davantage de graisse corporelle.</v>
+
+00:12:06.241 --> 00:12:13.602
+<v Clara>L'équilibre énergétique global compte, et les variations des réserves de glycogène s'accompagnent de variations d'eau dans l'organisme.</v>
+
+00:12:13.922 --> 00:12:23.791
+<v Julien>Le conseil général est donc de faire correspondre l'alimentation aux exigences de la séance, de préserver la récupération et d'éviter les restrictions systématiques.</v>
+
+00:12:23.921 --> 00:12:30.712
+<v Julien>Les sportifs qui souhaitent expérimenter des stratégies complexes peuvent se faire accompagner par un diététicien spécialisé.</v>
+
+00:12:30.842 --> 00:12:34.801
+<v Julien>La priorité reste une préparation régulière et soutenable.</v>
+
+00:12:35.121 --> 00:12:39.243
+<v Clara>Et maintenant, notre dernière découverte de 2026.</v>
+
+00:12:39.373 --> 00:12:43.378
+<v Clara>Julien, sais-tu pourquoi un mètre mesure exactement un mètre ?</v>
+
+00:12:43.698 --> 00:12:45.498
+<v Julien>Aujourd'hui, oui.</v>
+
+00:12:45.628 --> 00:12:53.128
+<v Julien>Mais il y a quelques siècles, deux commerçants pouvaient utiliser des unités portant le même nom et représentant des longueurs différentes.</v>
+
+00:12:53.258 --> 00:12:56.532
+<v Julien>Comment organiser des échanges fiables dans ces conditions ?</v>
+
+00:12:56.852 --> 00:13:02.959
+<v Clara>Après la Révolution française de 1789, un projet de normalisation des mesures prend forme.</v>
+
+00:13:03.089 --> 00:13:12.888
+<v Clara>Comme le rappelle le Smithsonian, l'ambition est de créer un système cohérent, où les unités sont liées entre elles et où les conversions reposent sur des puissances de dix.</v>
+
+00:13:13.208 --> 00:13:16.795
+<v Julien>La première définition du mètre s'appuie sur la taille de la Terre.</v>
+
+00:13:16.925 --> 00:13:21.023
+<v Julien>Elle correspond à un dix-millionième du quart d'un méridien terrestre.</v>
+
+00:13:21.153 --> 00:13:27.249
+<v Julien>L'idée est remarquable : chercher une référence naturelle plutôt qu'une mesure imposée par les usages d'une ville.</v>
+
+00:13:27.569 --> 00:13:31.121
+<v Clara>Mais mesurer la planète avec précision est difficile.</v>
+
+00:13:31.251 --> 00:13:38.426
+<v Clara>En 1875, dix-sept États signent la Convention du Mètre, qui établit le Bureau international des poids et mesures.</v>
+
+00:13:38.556 --> 00:13:44.048
+<v Clara>En 1889, un prototype international en platine iridié est adopté.</v>
+
+00:13:44.368 --> 00:13:46.539
+<v Julien>Et la science progresse encore.</v>
+
+00:13:46.669 --> 00:13:53.252
+<v Julien>En 1960, la référence matérielle est remplacée par une définition utilisant une radiation du krypton.</v>
+
+00:13:53.381 --> 00:14:02.077
+<v Julien>Puis, en 1983, le mètre est défini à partir de la distance parcourue par la lumière dans le vide pendant une fraction précise de seconde.</v>
+
+00:14:02.397 --> 00:14:08.864
+<v Clara>Cette fraction est un deux cent quatre-vingt-dix-neuf million sept cent quatre-vingt-douze mille quatre cent cinquante-huitième de seconde.</v>
+
+00:14:08.994 --> 00:14:14.822
+<v Clara>La vitesse de la lumière dans le vide est ainsi fixée exactement dans le système international.</v>
+
+00:14:15.142 --> 00:14:17.302
+<v Julien>Ce changement est essentiel.</v>
+
+00:14:17.432 --> 00:14:25.222
+<v Julien>Au lieu de dépendre d'un objet unique susceptible de subir des altérations, on dispose d'une définition fondée sur une constante physique.</v>
+
+00:14:25.352 --> 00:14:30.739
+<v Julien>Les laboratoires peuvent réaliser des mesures compatibles en utilisant des instruments adaptés.</v>
+
+00:14:31.059 --> 00:14:39.616
+<v Clara>Et derrière chaque plan de construction, chaque pièce mécanique et chaque mesure de distance, il y a cette coopération scientifique internationale.</v>
+
+00:14:39.746 --> 00:14:45.388
+<v Clara>Une infrastructure invisible qui rend possible une grande partie de notre vie quotidienne.</v>
+
+00:14:45.708 --> 00:14:51.885
+<v Julien>Une belle manière de terminer l'année : mesurer correctement avant de comparer, et comprendre avant de conclure.</v>
+
+00:14:52.205 --> 00:14:56.291
+<v Clara>Merci de nous avoir accompagnés pour cette édition du Brief du Matin.</v>
+
+00:14:56.421 --> 00:15:01.065
+<v Clara>Nous vous souhaitons une excellente fin d'année et un très bon passage en 2027.</v>
+
+00:15:01.195 --> 00:15:02.333
+<v Clara>À bientôt.</v>
