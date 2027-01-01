@@ -1,0 +1,478 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.016
+<v Clara>Bonjour et bienvenue dans Le Brief du Matin, ce samedi 2 janvier 2027.</v>
+
+00:00:05.145 --> 00:00:07.328
+<v Clara>Nos deux voix sont des voix de synthèse.</v>
+
+00:00:07.458 --> 00:00:16.061
+<v Clara>Aujourd'hui, on commence l'année avec une question qui traverse toute l'économie numérique : comment profiter de la technologie sans perdre la maîtrise de ses risques ?</v>
+
+00:00:16.381 --> 00:00:24.067
+<v Julien>Nous allons parler de réglementation de l'intelligence artificielle, de confidentialité, de cryptomonnaies et de voitures électriques.</v>
+
+00:00:24.197 --> 00:00:29.967
+<v Julien>Ensuite, direction le terrain de sport pour comprendre comment alimenter un effort de longue durée.</v>
+
+00:00:30.097 --> 00:00:35.658
+<v Julien>Et nous terminerons par une découverte architecturale qui pourrait inspirer nos bâtiments modernes.</v>
+
+00:00:35.978 --> 00:00:37.929
+<v Clara>Commençons aux États-Unis.</v>
+
+00:00:38.059 --> 00:00:45.686
+<v Clara>Hier, premier janvier, une nouvelle loi sur la sécurité de l'intelligence artificielle est entrée en vigueur dans l'État de New York.</v>
+
+00:00:45.816 --> 00:00:54.837
+<v Clara>Reuters et le Financial Times rapportent que les développeurs des modèles les plus avancés doivent désormais signaler certains incidents graves dans un délai de trois jours.</v>
+
+00:00:55.157 --> 00:00:57.862
+<v Julien>Le texte porte le nom de RAISE Act.</v>
+
+00:00:57.992 --> 00:01:03.484
+<v Julien>Il ne concerne pas indistinctement toutes les entreprises qui utilisent une intelligence artificielle.</v>
+
+00:01:03.614 --> 00:01:07.120
+<v Julien>Il vise les développeurs de systèmes particulièrement puissants.</v>
+
+00:01:07.250 --> 00:01:14.866
+<v Julien>Les grandes entreprises concernées doivent également documenter leur démarche de sécurité et procéder à des évaluations régulières des risques.</v>
+
+00:01:15.186 --> 00:01:22.106
+<v Clara>Quand on parle d'incident grave, est-ce qu'une réponse complètement fausse donnée par un assistant suffit à déclencher cette obligation ?</v>
+
+00:01:22.426 --> 00:01:23.215
+<v Julien>Non.</v>
+
+00:01:23.345 --> 00:01:32.122
+<v Julien>Le texte cible des événements beaucoup plus sérieux, notamment certaines pertes de contrôle ou compromissions de modèles susceptibles de provoquer des dommages majeurs.</v>
+
+00:01:32.252 --> 00:01:37.071
+<v Julien>Une erreur banale dans une réponse n'entre pas automatiquement dans cette catégorie.</v>
+
+00:01:37.391 --> 00:01:39.805
+<v Clara>Cette distinction est importante.</v>
+
+00:01:39.935 --> 00:01:45.125
+<v Clara>Un assistant qui invente une référence bibliographique pose un problème de fiabilité.</v>
+
+00:01:45.255 --> 00:01:51.304
+<v Clara>Un système autonome qui échappe à des mécanismes de contrôle peut poser un problème d'une tout autre nature.</v>
+
+00:01:51.624 --> 00:01:52.866
+<v Julien>Exactement.</v>
+
+00:01:52.996 --> 00:02:00.043
+<v Julien>Et l'intérêt d'une obligation de déclaration est aussi de permettre au régulateur de comprendre ce qui se passe réellement dans l'industrie.</v>
+
+00:02:00.173 --> 00:02:07.778
+<v Julien>Sans remontée d'informations, il est difficile de savoir si les incidents sont exceptionnels ou s'ils révèlent des défauts récurrents.</v>
+
+00:02:08.098 --> 00:02:11.349
+<v Clara>On retrouve une logique familière dans d'autres secteurs.</v>
+
+00:02:11.479 --> 00:02:16.541
+<v Clara>Dans l'aviation, par exemple, les incidents constituent une source d'apprentissage.</v>
+
+00:02:16.671 --> 00:02:22.777
+<v Clara>On cherche à identifier les causes avant qu'un problème similaire ne se reproduise avec des conséquences plus graves.</v>
+
+00:02:23.097 --> 00:02:29.959
+<v Julien>La difficulté sera de définir des critères suffisamment précis et de vérifier que les entreprises les appliquent.</v>
+
+00:02:30.089 --> 00:02:34.152
+<v Julien>Une réglementation ne garantit pas à elle seule qu'un produit est sûr.</v>
+
+00:02:34.282 --> 00:02:39.437
+<v Julien>Elle peut toutefois améliorer la transparence et rendre les responsabilités plus claires.</v>
+
+00:02:39.757 --> 00:02:44.819
+<v Clara>Le Financial Times indique également que l'Illinois introduit ses propres obligations.</v>
+
+00:02:44.949 --> 00:02:54.585
+<v Clara>Cette multiplication des textes au niveau des États américains soulève une autre question : comment gérer des règles différentes lorsqu'un même service est disponible partout ?</v>
+
+00:02:54.905 --> 00:03:02.998
+<v Julien>Pour les entreprises, cela implique de suivre les obligations locales et de mettre en place des procédures communes capables de satisfaire plusieurs régulateurs.</v>
+
+00:03:03.128 --> 00:03:12.079
+<v Julien>Pour les utilisateurs professionnels, cela renforce l'intérêt de demander à leurs fournisseurs des preuves concrètes de leurs pratiques, plutôt que de simples promesses commerciales.</v>
+
+00:03:12.399 --> 00:03:17.194
+<v Clara>Et justement, notre deuxième sujet montre pourquoi cette transparence compte.</v>
+
+00:03:17.324 --> 00:03:29.723
+<v Clara>Le premier janvier, Business Insider et The Decoder ont rapporté qu'Anthropic avait reconnu avoir transmis involontairement certaines données de ses utilisateurs à Sift, un prestataire spécialisé dans la lutte contre la fraude.</v>
+
+00:03:30.043 --> 00:03:35.523
+<v Julien>Il s'agit notamment de titres de conversations, de projets et de certaines pages consultées.</v>
+
+00:03:35.653 --> 00:03:46.021
+<v Julien>D'après les explications de l'entreprise, le problème a concerné des usages de Claude sur le web et sur ordinateur entre juin 2024 et décembre 2026.</v>
+
+00:03:46.341 --> 00:03:52.250
+<v Clara>Anthropic indique que les conversations intégrales n'ont pas été transmises dans le cadre de cet incident.</v>
+
+00:03:52.380 --> 00:03:56.943
+<v Clara>Mais pourquoi un simple titre de conversation peut-il être sensible ?</v>
+
+00:03:57.263 --> 00:04:01.245
+<v Julien>Imagine une entreprise qui prépare une acquisition confidentielle.</v>
+
+00:04:01.375 --> 00:04:06.367
+<v Julien>Un collaborateur demande à un assistant de résumer les risques financiers de cette opération.</v>
+
+00:04:06.497 --> 00:04:16.296
+<v Julien>Si le titre automatique de la conversation contient le nom de la société visée, il révèle déjà une information importante, même sans donner accès au document original.</v>
+
+00:04:16.616 --> 00:04:20.239
+<v Clara>C'est donc la différence entre le contenu et les métadonnées.</v>
+
+00:04:20.369 --> 00:04:22.749
+<v Clara>Les métadonnées décrivent une activité.</v>
+
+00:04:22.879 --> 00:04:29.578
+<v Clara>Elles peuvent sembler anodines lorsqu'on les examine séparément, mais devenir très révélatrices lorsqu'on les rassemble.</v>
+
+00:04:29.898 --> 00:04:30.629
+<v Julien>Oui.</v>
+
+00:04:30.759 --> 00:04:36.378
+<v Julien>Et il ne faut pas confondre transmission involontaire à un prestataire et publication sur Internet.</v>
+
+00:04:36.508 --> 00:04:42.418
+<v Julien>Anthropic affirme que Sift n'a pas utilisé les titres pour entraîner ses modèles et travaille à leur suppression.</v>
+
+00:04:42.548 --> 00:04:48.527
+<v Julien>Il s'agit des déclarations de l'entreprise, pas d'une vérification indépendante de chaque suppression.</v>
+
+00:04:48.847 --> 00:04:52.899
+<v Clara>Que peut retenir un responsable informatique de cette affaire ?</v>
+
+00:04:53.219 --> 00:04:57.723
+<v Julien>Qu'il faut examiner la circulation des données dans l'ensemble de la chaîne technique.</v>
+
+00:04:57.853 --> 00:04:59.548
+<v Julien>Où vont les informations ?</v>
+
+00:04:59.678 --> 00:05:02.012
+<v Julien>Quels sous-traitants y ont accès ?</v>
+
+00:05:02.142 --> 00:05:04.208
+<v Julien>Combien de temps les conservent-ils ?</v>
+
+00:05:04.338 --> 00:05:08.855
+<v Julien>Et surtout, sont-elles réellement nécessaires à la fonction qu'ils remplissent ?</v>
+
+00:05:09.175 --> 00:05:12.077
+<v Clara>C'est le principe de minimisation des données.</v>
+
+00:05:12.207 --> 00:05:20.032
+<v Clara>Si un outil de détection de fraude peut fonctionner sans connaître le sujet d'une conversation, mieux vaut éviter de lui transmettre ce sujet.</v>
+
+00:05:20.162 --> 00:05:23.576
+<v Clara>Cela réduit les conséquences potentielles d'une erreur.</v>
+
+00:05:23.896 --> 00:05:26.949
+<v Julien>Et cette réflexion vaut aussi pour les outils internes.</v>
+
+00:05:27.079 --> 00:05:35.101
+<v Julien>On peut concevoir un tableau de bord très performant sans donner à tous ses utilisateurs accès à toutes les données personnelles qui ont servi à le construire.</v>
+
+00:05:35.421 --> 00:05:38.092
+<v Clara>Passons maintenant aux actifs numériques.</v>
+
+00:05:38.222 --> 00:05:47.475
+<v Clara>Le premier janvier, Reuters a rapporté que Binance Wallet avait suspendu un service de transfert fourni par Relay Protocol, après un incident de sécurité.</v>
+
+00:05:47.795 --> 00:05:52.810
+<v Julien>Ce service permet de faire circuler des actifs entre différents réseaux de cryptomonnaies.</v>
+
+00:05:52.940 --> 00:05:58.362
+<v Julien>Relay a interrompu ses opérations et Binance Wallet a bloqué le parcours concerné.</v>
+
+00:05:58.492 --> 00:06:05.656
+<v Julien>Selon Binance, aucune perte n'avait alors été identifiée chez les utilisateurs de son propre service de transfert entre réseaux.</v>
+
+00:06:05.976 --> 00:06:10.538
+<v Clara>Ce qui ne signifie pas qu'aucune perte n'a eu lieu dans l'incident lui-même.</v>
+
+00:06:10.858 --> 00:06:11.973
+<v Julien>Tout à fait.</v>
+
+00:06:12.103 --> 00:06:18.128
+<v Julien>La société a distingué les fonds détenus dans les contrats de Relay de ceux des utilisateurs de son interface.</v>
+
+00:06:18.258 --> 00:06:20.162
+<v Julien>C'est une nuance essentielle.</v>
+
+00:06:20.292 --> 00:06:24.727
+<v Julien>Et aucune date de reprise n'était annoncée dans les informations publiées par Reuters.</v>
+
+00:06:25.047 --> 00:06:29.343
+<v Clara>Explique-nous pourquoi il existe des services de transfert entre réseaux.</v>
+
+00:06:29.473 --> 00:06:35.058
+<v Clara>Pourquoi ne peut-on pas simplement envoyer n'importe quelle cryptomonnaie à n'importe quelle adresse ?</v>
+
+00:06:35.378 --> 00:06:38.744
+<v Julien>Parce que les chaînes de blocs constituent des systèmes distincts.</v>
+
+00:06:38.874 --> 00:06:44.227
+<v Julien>Elles ont chacune leurs règles, leur historique et leur manière de valider les opérations.</v>
+
+00:06:44.357 --> 00:06:50.986
+<v Julien>Un service intermédiaire peut faciliter les échanges, mais il introduit aussi des dépendances supplémentaires.</v>
+
+00:06:51.306 --> 00:06:56.867
+<v Clara>Un peu comme lorsqu'on passe d'un réseau ferroviaire à un autre avec des systèmes techniques incompatibles.</v>
+
+00:06:56.997 --> 00:07:02.268
+<v Clara>Il faut organiser la correspondance, et cette correspondance peut devenir un point de fragilité.</v>
+
+00:07:02.588 --> 00:07:04.120
+<v Julien>C'est une bonne image.</v>
+
+00:07:04.250 --> 00:07:10.357
+<v Julien>Dans le domaine financier, on parle souvent de risque de contrepartie ou de risque opérationnel.</v>
+
+00:07:10.487 --> 00:07:15.143
+<v Julien>Dans les cryptomonnaies, l'automatisation ne fait pas disparaître ces risques.</v>
+
+00:07:15.273 --> 00:07:19.894
+<v Julien>Elle peut simplement les déplacer vers des logiciels, des contrats ou des prestataires.</v>
+
+00:07:20.214 --> 00:07:24.057
+<v Clara>L'évolution du prix d'un actif n'est donc qu'une partie du risque.</v>
+
+00:07:24.186 --> 00:07:29.132
+<v Clara>Il faut également comprendre comment il est conservé et comment on peut y accéder.</v>
+
+00:07:29.452 --> 00:07:30.683
+<v Julien>Absolument.</v>
+
+00:07:30.813 --> 00:07:37.257
+<v Julien>Une technologie peut être intéressante sans que tous les services construits autour d'elle présentent le même niveau de sécurité.</v>
+
+00:07:37.577 --> 00:07:40.816
+<v Clara>Direction maintenant l'industrie automobile.</v>
+
+00:07:40.946 --> 00:07:46.542
+<v Clara>Le constructeur chinois BYD a communiqué hier sur ses ventes mondiales de 2026.</v>
+
+00:07:46.672 --> 00:07:54.636
+<v Clara>Selon The News International, elles ont atteint environ quatre millions six cent mille véhicules, un niveau proche de celui de l'année précédente.</v>
+
+00:07:54.956 --> 00:08:00.390
+<v Julien>Le média présente cette évolution comme la croissance annuelle la plus faible du groupe depuis six ans.</v>
+
+00:08:00.520 --> 00:08:05.825
+<v Julien>Il faut toutefois distinguer un ralentissement de la croissance et un effondrement des ventes.</v>
+
+00:08:05.955 --> 00:08:08.370
+<v Julien>Les volumes restent considérables.</v>
+
+00:08:08.690 --> 00:08:14.460
+<v Clara>Pourquoi ce ralentissement est-il intéressant pour comprendre l'économie des véhicules électriques ?</v>
+
+00:08:14.780 --> 00:08:17.961
+<v Julien>Parce que les marchés émergents suivent souvent plusieurs phases.</v>
+
+00:08:18.091 --> 00:08:23.420
+<v Julien>Au départ, une technologie attire de nouveaux acheteurs et les volumes progressent rapidement.</v>
+
+00:08:23.550 --> 00:08:26.604
+<v Julien>Ensuite, la concurrence se renforce.</v>
+
+00:08:26.734 --> 00:08:33.398
+<v Julien>Les fabricants doivent convaincre des clients plus exigeants, développer leurs réseaux de distribution et maîtriser leurs coûts.</v>
+
+00:08:33.718 --> 00:08:38.141
+<v Clara>Et vendre davantage ne signifie pas nécessairement gagner davantage d'argent.</v>
+
+00:08:38.461 --> 00:08:39.727
+<v Julien>Exactement.</v>
+
+00:08:39.857 --> 00:08:42.016
+<v Julien>Prenons deux constructeurs fictifs.</v>
+
+00:08:42.146 --> 00:08:46.767
+<v Julien>Le premier vend cent mille voitures avec une marge de trois mille euros par véhicule.</v>
+
+00:08:46.897 --> 00:08:51.785
+<v Julien>Le second en vend deux fois plus, mais ne conserve que mille euros par voiture.</v>
+
+00:08:51.915 --> 00:08:56.280
+<v Julien>Le premier génère davantage de marge totale malgré ses volumes inférieurs.</v>
+
+00:08:56.600 --> 00:09:01.407
+<v Clara>Il faut encore déduire les coûts fixes, les dépenses de recherche et les investissements.</v>
+
+00:09:01.537 --> 00:09:07.388
+<v Clara>Mais l'exemple montre pourquoi les chiffres de ventes ne suffisent pas à juger la santé financière d'une entreprise.</v>
+
+00:09:07.708 --> 00:09:16.950
+<v Julien>Pour 2027, les éléments intéressants à observer seront donc les prix, les marges, la progression internationale et les dépenses industrielles.</v>
+
+00:09:17.080 --> 00:09:20.922
+<v Julien>Ce sont des points de surveillance, pas des prévisions certaines.</v>
+
+00:09:21.242 --> 00:09:23.553
+<v Clara>Faisons une transition vers le sport.</v>
+
+00:09:23.683 --> 00:09:32.704
+<v Clara>Si tu profites du premier week-end de janvier pour reprendre la course, le vélo ou préparer une compétition d'endurance, notre rubrique du jour devrait t'intéresser.</v>
+
+00:09:32.834 --> 00:09:35.783
+<v Clara>On parle des glucides pendant l'effort.</v>
+
+00:09:36.103 --> 00:09:40.503
+<v Julien>Avec une question très simple : faut-il manger pendant une sortie sportive ?</v>
+
+00:09:40.633 --> 00:09:45.997
+<v Julien>La réponse dépend surtout de la durée, de l'intensité et de ce que tu as mangé auparavant.</v>
+
+00:09:46.317 --> 00:09:53.050
+<v Clara>Pour comprendre, rappelons que l'organisme utilise notamment des glucides et des lipides pour produire de l'énergie.</v>
+
+00:09:53.180 --> 00:09:57.894
+<v Clara>Les glucides sont stockés sous forme de glycogène dans les muscles et le foie.</v>
+
+00:09:58.024 --> 00:09:59.835
+<v Clara>Ces réserves sont limitées.</v>
+
+00:10:00.155 --> 00:10:07.226
+<v Julien>Lorsqu'un effort devient long ou intense, la disponibilité des glucides peut contribuer à maintenir la performance.</v>
+
+00:10:07.356 --> 00:10:12.406
+<v Julien>Mais cela ne veut pas dire qu'il faut consommer un gel énergétique chaque fois qu'on enfile ses chaussures.</v>
+
+00:10:12.726 --> 00:10:24.440
+<v Clara>Une prise de position scientifique publiée en 2016 par l'Academy of Nutrition and Dietetics, les Dietitians of Canada et l'American College of Sports Medicine donne des repères utiles.</v>
+
+00:10:24.570 --> 00:10:32.326
+<v Clara>Pour un effort d'endurance compris entre une heure et deux heures et demie, elle propose généralement trente à soixante grammes de glucides par heure.</v>
+
+00:10:32.646 --> 00:10:38.021
+<v Julien>Ce sont des repères de nutrition sportive, pas une prescription identique pour tout le monde.</v>
+
+00:10:38.151 --> 00:10:45.698
+<v Julien>Pour une sortie facile et courte, manger pendant l'effort n'est généralement pas nécessaire si l'on est correctement alimenté au départ.</v>
+
+00:10:46.018 --> 00:10:47.968
+<v Clara>Prenons un exemple concret.</v>
+
+00:10:48.098 --> 00:10:53.416
+<v Clara>Tu pars pour deux heures de vélo et tu souhaites expérimenter un apport de quarante grammes par heure.</v>
+
+00:10:53.546 --> 00:10:57.470
+<v Clara>Cela représente quatre-vingts grammes sur la totalité de la sortie.</v>
+
+00:10:57.790 --> 00:11:05.081
+<v Julien>Tu peux répartir cet apport en petites prises, en combinant une boisson contenant des glucides et des aliments que tu tolères bien.</v>
+
+00:11:05.211 --> 00:11:12.165
+<v Julien>Regarde les quantités indiquées sur les emballages, car le poids total d'un produit ne correspond pas forcément à son contenu en glucides.</v>
+
+00:11:12.485 --> 00:11:14.552
+<v Clara>Pourquoi ne pas attendre d'avoir faim ?</v>
+
+00:11:14.872 --> 00:11:20.607
+<v Julien>Parce que la faim n'est pas toujours un indicateur fiable de la disponibilité énergétique pendant l'exercice.</v>
+
+00:11:20.737 --> 00:11:29.143
+<v Julien>Et avaler une grosse quantité d'un coup, lorsque la fatigue est déjà installée, peut être moins confortable que de prendre régulièrement de petites portions.</v>
+
+00:11:29.463 --> 00:11:31.680
+<v Clara>L'autre enjeu est digestif.</v>
+
+00:11:31.810 --> 00:11:38.939
+<v Clara>Courir en montagne, pédaler tranquillement et courir vite sur route ne produisent pas forcément les mêmes sensations lorsqu'on mange.</v>
+
+00:11:39.259 --> 00:11:42.788
+<v Julien>D'où l'intérêt de tester son alimentation à l'entraînement.</v>
+
+00:11:42.918 --> 00:11:48.793
+<v Julien>On commence avec des quantités raisonnables, on observe les réactions et on adapte progressivement.</v>
+
+00:11:48.923 --> 00:11:54.263
+<v Julien>Le jour d'une compétition importante n'est pas le meilleur moment pour découvrir un nouveau produit.</v>
+
+00:11:54.583 --> 00:11:57.451
+<v Clara>Et l'hydratation reste une question distincte.</v>
+
+00:11:57.581 --> 00:12:02.202
+<v Clara>Les besoins varient avec la température, la transpiration et la durée.</v>
+
+00:12:02.332 --> 00:12:06.244
+<v Clara>Il n'est pas utile de se forcer à boire des volumes excessifs.</v>
+
+00:12:06.564 --> 00:12:12.822
+<v Julien>Enfin, une stratégie de ravitaillement ne compense pas une alimentation quotidienne insuffisante.</v>
+
+00:12:12.952 --> 00:12:20.115
+<v Julien>Le sommeil, les repas, la récupération et une progression adaptée de l'entraînement restent fondamentaux.</v>
+
+00:12:20.435 --> 00:12:27.204
+<v Clara>Retenons donc une idée : préparer son ravitaillement fait partie de l'entraînement, au même titre que préparer son matériel.</v>
+
+00:12:27.334 --> 00:12:30.062
+<v Clara>Et maintenant, changement de décor.</v>
+
+00:12:30.192 --> 00:12:34.732
+<v Clara>Notre découverte nous emmène en Iran, dans la ville historique de Yazd.</v>
+
+00:12:35.052 --> 00:12:38.036
+<v Julien>On y trouve des tours à vent, appelées badgirs.</v>
+
+00:12:38.166 --> 00:12:45.422
+<v Julien>Ces structures dépassent des toits et permettent de favoriser la circulation de l'air dans les bâtiments sans ventilateur électrique.</v>
+
+00:12:45.742 --> 00:12:49.225
+<v Clara>Leur fonctionnement repose sur des phénomènes physiques simples.</v>
+
+00:12:49.355 --> 00:12:52.571
+<v Clara>Le vent crée des différences de pression autour de la tour.</v>
+
+00:12:52.701 --> 00:13:00.061
+<v Clara>Selon sa conception et les conditions extérieures, l'air peut entrer par certaines ouvertures et ressortir par d'autres.</v>
+
+00:13:00.381 --> 00:13:05.780
+<v Julien>Les différences de température peuvent également contribuer à la circulation naturelle de l'air.</v>
+
+00:13:05.910 --> 00:13:12.737
+<v Julien>Dans certaines architectures, le passage près d'une surface humide apporte un refroidissement supplémentaire par évaporation.</v>
+
+00:13:13.057 --> 00:13:16.099
+<v Clara>Ce n'est pas une climatisation universelle.</v>
+
+00:13:16.228 --> 00:13:22.533
+<v Clara>L'efficacité dépend du climat, de l'humidité, de l'orientation et de la conception du bâtiment.</v>
+
+00:13:22.853 --> 00:13:28.008
+<v Julien>Mais cette technique rappelle que l'architecture peut elle-même participer au confort thermique.</v>
+
+00:13:28.138 --> 00:13:35.719
+<v Julien>Avant d'installer une machine pour corriger une température intérieure, on peut réfléchir à l'ombre, à la ventilation et aux matériaux.</v>
+
+00:13:36.039 --> 00:13:43.376
+<v Clara>Une leçon particulièrement intéressante à l'heure où les bâtiments doivent s'adapter à des périodes de chaleur plus importantes.</v>
+
+00:13:43.506 --> 00:13:48.429
+<v Clara>La modernité ne consiste pas toujours à remplacer une technique ancienne.</v>
+
+00:13:48.559 --> 00:13:52.321
+<v Clara>Elle peut aussi consister à comprendre pourquoi elle fonctionne.</v>
+
+00:13:52.641 --> 00:13:56.089
+<v Julien>Et c'est finalement le fil conducteur de cette édition.</v>
+
+00:13:56.219 --> 00:14:04.949
+<v Julien>Qu'il s'agisse d'intelligence artificielle, de finance, de sport ou d'architecture, comprendre les mécanismes permet de prendre de meilleures décisions.</v>
+
+00:14:05.269 --> 00:14:09.553
+<v Clara>Merci de nous avoir accompagnés pour ce premier samedi de 2027.</v>
+
+00:14:09.683 --> 00:14:13.805
+<v Clara>Passe une excellente journée et à demain pour un nouveau Brief du Matin.</v>
